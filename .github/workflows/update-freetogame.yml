@@ -2,7 +2,7 @@ name: Update FreeToGame Archive
 
 on:
   schedule:
-    - cron: '0 */3 * * *'
+    - cron: "0 */3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -11,27 +11,31 @@ permissions:
 jobs:
   update-catalog:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: "20"
 
-      - name: Jalankan skrip pengambil data FreeToGame
+      - name: Run FreeToGame fetcher
         run: node scripts/fetch-freetogame.js
 
-      - name: Commit dan push pembaruan data
+      - name: Commit and push changes safely
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add index.json games-*.json scripts/ftg-state.json 2>/dev/null || true
-          if ! git diff --cached --quiet; then
-            git commit -m "Auto update FreeToGame archive"
-            git push
-          else
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add -A
+          if git diff --staged --quiet; then
             echo "Tidak ada perubahan data baru."
+            exit 0
           fi
+          git commit -m "chore: update FreeToGame catalog ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          git pull --rebase --autostash origin main
+          git push origin main
