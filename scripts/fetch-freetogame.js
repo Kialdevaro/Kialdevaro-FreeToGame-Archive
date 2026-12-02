@@ -8,6 +8,8 @@ const STATE_PATH = path.join(__dirname, "ftg-state.json");
 
 const SHARD_SIZE = 1000;
 const DETAIL_BATCH_SIZE = 25;
+const MAX_SCAN_PER_RUN = 150;
+const MAX_RUN_MS = 120000; // 2 menit batas aman eksekusi
 
 function cleanText(text = "") {
   if (!text) return "";
@@ -47,9 +49,10 @@ function loadExistingGames() {
   return collected;
 }
 
-function writeShards(allGames) {
+function writeShards(allGames, dataChanged) {
   const shardNames = [];
   const totalShards = Math.max(1, Math.ceil(allGames.length / SHARD_SIZE));
+  const prevIndex = readJsonSafe(INDEX_PATH, null);
 
   for (let i = 0; i < totalShards; i++) {
     const start = i * SHARD_SIZE;
@@ -69,11 +72,15 @@ function writeShards(allGames) {
     }
   }
 
+  const updatedAt = dataChanged || !(prevIndex && prevIndex.updated_at)
+    ? new Date().toISOString()
+    : prevIndex.updated_at;
+
   const indexPayload = {
     total_games: allGames.length,
     shard_size: SHARD_SIZE,
     shards: shardNames,
-    updated_at: new Date().toISOString()
+    updated_at: updatedAt
   };
 
   fs.writeFileSync(INDEX_PATH, JSON.stringify(indexPayload, null, 2) + "\n", "utf8");
@@ -94,6 +101,7 @@ async function fetchGameDetail(id) {
 }
 
 async function run() {
+  const startTimeMs = Date.now();
   const existing = loadExistingGames();
   const mapById = new Map();
 
@@ -107,18 +115,24 @@ async function run() {
 
   const baseList = await fetchAllBaseGames();
   let addedCount = 0;
+  let updatedCount = 0;
 
   for (const item of baseList) {
+    if (Date.now() - startTimeMs > MAX_RUN_MS) {
+      console.log("Batas waktu aman sinkronisasi daftar tercapai.");
+      break;
+    }
     if (!item || item.id === undefined || item.id === null) continue;
     const key = String(item.id);
+    const shortDesc = cleanText(item.short_description);
 
     if (!mapById.has(key)) {
       mapById.set(key, {
         id: item.id,
         title: item.title || "Tanpa Judul",
         thumbnail: item.thumbnail || "",
-        short_description: cleanText(item.short_description),
-        description: cleanText(item.short_description),
+        short_description: shortDesc,
+        description: shortDesc,
         game_url: item.game_url || "",
         genre: item.genre || "Free-to-Play",
         platform: item.platform || "PC (Windows)",
@@ -133,19 +147,30 @@ async function run() {
       addedCount++;
     } else {
       const old = mapById.get(key);
-      old.title = item.title || old.title;
-      old.thumbnail = item.thumbnail || old.thumbnail;
-      old.game_url = item.game_url || old.game_url;
-      old.genre = item.genre || old.genre;
-      old.platform = item.platform || old.platform;
-      old.publisher = item.publisher || old.publisher;
-      old.developer = item.developer || old.developer;
-      if (!old.short_description && item.short_description) {
-        old.short_description = cleanText(item.short_description);
+      let changed = false;
+
+      if (item.title && item.title !== old.title) { old.title = item.title; changed = true; }
+      if (item.thumbnail && item.thumbnail !== old.thumbnail) { old.thumbnail = item.thumbnail; changed = true; }
+      if (item.game_url && item.game_url !== old.game_url) { old.game_url = item.game_url; changed = true; }
+      if (item.genre && item.genre !== old.genre) { old.genre = item.genre; changed = true; }
+      if (item.platform && item.platform !== old.platform) { old.platform = item.platform; changed = true; }
+      if (item.publisher && item.publisher !== old.publisher) { old.publisher = item.publisher; changed = true; }
+      if (item.developer && item.developer !== old.developer) { old.developer = item.developer; changed = true; }
+      if (item.release_date && item.release_date !== old.release_date) { old.release_date = item.release_date; changed = true; }
+
+      if (shortDesc && shortDesc !== old.short_description) {
+        old.short_description = shortDesc;
+        if (!old.detail_enriched || !old.description) {
+          old.description = shortDesc;
+        }
+        changed = true;
       }
-      if (!old.description && item.short_description) {
-        old.description = cleanText(item.short_description);
+
+      if (typeof old.detail_enriched !== "boolean") {
+        old.detail_enriched = Array.isArray(old.screenshots) && old.screenshots.length > 0;
       }
+
+      if (changed) updatedCount++;
     }
   }
 
@@ -154,19 +179,25 @@ async function run() {
   const startCursor = typeof state.cursor === "number" ? state.cursor : 0;
 
   let enrichedCount = 0;
-  let checked = 0;
-  let idx = startCursor % Math.max(1, allGames.length);
+  let scanned = 0;
+  let idx = allGames.length > 0 ? startCursor % allGames.length : 0;
 
-  while (checked < allGames.length && enrichedCount < DETAIL_BATCH_SIZE) {
+  while (
+    allGames.length > 0 &&
+    scanned < Math.min(allGames.length, MAX_SCAN_PER_RUN) &&
+    enrichedCount < DETAIL_BATCH_SIZE &&
+    Date.now() - startTimeMs <= MAX_RUN_MS
+  ) {
     const game = allGames[idx];
     if (game && !game.detail_enriched) {
       try {
         const detail = await fetchGameDetail(game.id);
         if (detail) {
-          if (detail.description) {
-            game.description = cleanText(detail.description);
+          const cleanDetailDesc = cleanText(detail.description);
+          if (cleanDetailDesc && cleanDetailDesc.length >= (game.description || "").length) {
+            game.description = cleanDetailDesc;
           }
-          if (Array.isArray(detail.screenshots)) {
+          if (Array.isArray(detail.screenshots) && detail.screenshots.length > 0) {
             game.screenshots = detail.screenshots
               .map((s) => (typeof s === "string" ? s : s && s.image))
               .filter(Boolean);
@@ -182,15 +213,16 @@ async function run() {
         console.error(`Gagal ambil detail ID ${game.id}:`, err.message);
       }
     }
-    idx = (idx + 1) % Math.max(1, allGames.length);
-    checked++;
+    idx = (idx + 1) % allGames.length;
+    scanned++;
   }
 
+  const dataChanged = addedCount > 0 || updatedCount > 0 || enrichedCount > 0;
   fs.writeFileSync(STATE_PATH, JSON.stringify({ cursor: idx }, null, 2) + "\n", "utf8");
-  const shardNames = writeShards(allGames);
+  const shardNames = writeShards(allGames, dataChanged);
 
   console.log(
-    `Selesai. Total: ${allGames.length} game, Baru: ${addedCount}, Detail dilengkapi: ${enrichedCount}, Shards: ${shardNames.join(", ")}`
+    `Selesai. Total: ${allGames.length} game, Baru: ${addedCount}, Diperbarui: ${updatedCount}, Detail dilengkapi: ${enrichedCount}, Shards: ${shardNames.join(", ")}, Cursor: ${idx}`
   );
 }
 
