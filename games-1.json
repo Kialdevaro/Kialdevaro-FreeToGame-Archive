@@ -1382,7 +1382,7 @@
     "title": "Gloria Victis",
     "thumbnail": "https://www.freetogame.com/g/646/thumbnail.jpg",
     "short_description": "A free-to-play low-fantasy medieval MMORPG.",
-    "description": "A free-to-play low-fantasy medieval MMORPG.",
+    "description": "Gamigo’s Gloria Victis is a free-to-play open-world medieval MMORPG that combines features from games like Mount & Blade and PlanetSide 2 with an atmosphere reminiscent of The Witcher. Take on a variety of roles: soldier, knight, assassin, huntsman, and more – or all of them – via the game’s class-less progression system. No need to choose, you can build the character you want and even have hundreds of items to choose from to customize your equipment. Once the character is built, explore the open world and compete against other players for control of territories. Claim land and siege towns and castles. Build your own fortifications to defend against those who would attack you. Just be aware of where you’re traveling, because some areas of the map are riskier than others – although the rewards increase to match. In some of these areas, players will be able to choose the loot they want from defeated enemies, but only within a limited amount of time. The game’s medieval low-fantasy setting will appeal to those players looking for something a bit more realistic. As players explore, they’ll come across forests, swamps, ruins, snowy mountaintops, and more. They’ll also uncover ancient secrets and dig up plenty of treasure.",
     "game_url": "https://www.freetogame.com/open/gloria-victis",
     "genre": "MMORPG",
     "platform": "PC (Windows)",
@@ -1390,16 +1390,26 @@
     "developer": "Gamigo",
     "release_date": "2026-06-17",
     "freetogame_profile_url": "https://www.freetogame.com/gloria-victis",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/646/gloria-victis-1.jpg",
+      "https://www.freetogame.com/g/646/gloria-victis-2.jpg",
+      "https://www.freetogame.com/g/646/gloria-victis-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 7 Sp. 64-bit",
+      "processor": "Intel Core i3 or AMD Athlon II X4 with at least 2,7 GHz",
+      "memory": "8 GB RAM",
+      "graphics": "GeForce GT 740, Radeon HD 7750 - at least 2GB GPU memory",
+      "storage": "15 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 647,
     "title": "RF Online Next",
     "thumbnail": "https://www.freetogame.com/g/647/thumbnail.jpg",
     "short_description": "A free-to-play sci-fi PvP MMORPG.",
-    "description": "A free-to-play sci-fi PvP MMORPG.",
+    "description": "RF Online Next is a sci-fi PvP MMORPG set on the world of Novus, where humanity must fight against machines. Some members of humanity have evolved into beings known as Scions and can use Arcane relics and Biosuits in combat. The suits act as an artificial body and allow them to fly and swap abilities mid-combat as needed. RF Online Next hosts faction battles that reward the winning teams with key resources and a share of taxes from the game’s market. The game also features a full storyline with various regions and dungeons for players to explore. Fight world bosses and take part in world and server-wide battles.",
     "game_url": "https://www.freetogame.com/open/rf-online-next",
     "genre": "MMORPG",
     "platform": "PC (Windows)",
@@ -1407,16 +1417,26 @@
     "developer": "Netmarble",
     "release_date": "2026-06-15",
     "freetogame_profile_url": "https://www.freetogame.com/rf-online-next",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/647/rf-online-next-1.jpg",
+      "https://www.freetogame.com/g/647/rf-online-next-2.jpg",
+      "https://www.freetogame.com/g/647/rf-online-next-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 (64-bit) or later",
+      "processor": "Intel i5 8400",
+      "memory": "12 GB",
+      "graphics": "NVIDIA GeForce GTX 1060",
+      "storage": "30 GB"
+    },
+    "detail_enriched": true
   },
   {
     "id": 644,
     "title": "World of Tanks: HEAT",
     "thumbnail": "https://www.freetogame.com/g/644/thumbnail.jpg",
     "short_description": "A free-to-play hero-based shooter set in the World of Tanks universe.",
-    "description": "A free-to-play hero-based shooter set in the World of Tanks universe.",
+    "description": "Experience World of Tanks in a whole new way with World of Tanks: HEAT. Rather than just being built around tanks, the 5v5 and 10v10 hero-driven PvP game asks players to choose from a roster of unique Agents with varying abilities to pilot upgradable tanks in combat. Between the two, players can create a playstyle that appeals to them. As Wargaming built World of Tanks: HEAT, they also built a completely new engine to support it, creating a visual environment that allows players to feel every action. Improved combat visuals, particle effects, and VFX all enhance the experience. World of Tanks: HEAT is a cross-platform game available on PC, Steam Deck, PlayStation 5, Xbox Series X|S, and GeForce Now. It features both cross-platform play and progression.",
     "game_url": "https://www.freetogame.com/open/world-of-tanks-heat",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -1424,16 +1444,26 @@
     "developer": "Wargaming Group Limited",
     "release_date": "2026-05-26",
     "freetogame_profile_url": "https://www.freetogame.com/world-of-tanks-heat",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/644/world-of-tanks-heat-1.jpg",
+      "https://www.freetogame.com/g/644/world-of-tanks-heat-2.jpg",
+      "https://www.freetogame.com/g/644/world-of-tanks-heat-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": " Windows® 10 64 Bit (latest update)",
+      "processor": " Intel® Core™ i5-4670K or AMD",
+      "memory": "8 GB RAM",
+      "graphics": "NVIDIA GeForce® GTX 1050 (2GB) , AMD Radeon™ RX 560 (2 GB), or Intel® Arc™ A310 (4 GB)",
+      "storage": " 60 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 643,
     "title": "The Division Resurgence",
     "thumbnail": "https://www.freetogame.com/g/643/thumbnail.jpg",
     "short_description": "A free-to-play open-world shooter set in The Division universe.",
-    "description": "A free-to-play open-world shooter set in The Division universe.",
+    "description": "Set in New York City, Ubisoft’s The Division Resurgence is an open-world shooter that can be played alone or in co-op. Explore areas based on the city’s most well-known locations while completing over 100 activities and experiencing the story of a plot threatening the city. The game offers plenty of variety when it comes to weapons and gear. Players can easily customize them using skins and cosmetics as well. Weapons and gear are obtainable via gameplay (looting and crafting), as are some skins and cosmetics. In the game’s storyline, players are part of a first wave of SHD agents, choosing a specialization that fits them, complete with signature weapons and gadgets. During this story, they’ll learn more about the events of Division 1 & 2. Players can either experience the story alone or bring along friends in co-op mode. As for PvP, players can head to a PvPvE area known as the Dark Zone. There, they can compete solo or with a team, earning gear and other rewards as they do.",
     "game_url": "https://www.freetogame.com/open/the-division-resurgence",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -1441,16 +1471,26 @@
     "developer": "Ubisoft",
     "release_date": "2026-04-29",
     "freetogame_profile_url": "https://www.freetogame.com/the-division-resurgence",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/643/the-division-resurgence-1.jpg",
+      "https://www.freetogame.com/g/643/the-division-resurgence-2.jpg",
+      "https://www.freetogame.com/g/643/the-division-resurgence-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 11",
+      "processor": "Intel i5-4800",
+      "memory": "8 GB Dual Channel",
+      "graphics": "Intel UHD 630 Integrated GPU",
+      "storage": "30 GB (SSD Required)"
+    },
+    "detail_enriched": true
   },
   {
     "id": 639,
     "title": "The Seven Deadly Sins: Origin",
     "thumbnail": "https://www.freetogame.com/g/639/thumbnail.jpg",
     "short_description": "A free-to-play action RPG based on the manga and anime.",
-    "description": "A free-to-play action RPG based on the manga and anime.",
+    "description": "Explore the world of Britannia with the next generation of heroes and some of your favorite characters in Netmarble’s open-world RPG. The Seven Deadly Sins: Origin follows the story of Prince Tristan of the Kingdom of Liones as he and his friends go on an epic journey to fix the issues caused by temporal distortions. Luckily, they have the help of a device that allows them to reverse time. The gacha game is based on the popular manga and anime, allowing players to add well-known characters, as well as new ones, to their roster. Build the best team to deal with the world’s various monsters and bosses as you explore the landscape and put things right. In addition to the hero collecting and combat, the game offers several types of relaxing activities, such as fishing, cooking, and crafting. Players can also uncover hidden dungeons, track down treasure, and just enjoy the journey.",
     "game_url": "https://www.freetogame.com/open/the-seven-deadly-sins-origin",
     "genre": "RPG",
     "platform": "PC (Windows)",
@@ -1459,15 +1499,21 @@
     "release_date": "2026-03-16",
     "freetogame_profile_url": "https://www.freetogame.com/the-seven-deadly-sins-origin",
     "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "minimum_system_requirements": {
+      "os": "Windows 10 64 bit",
+      "processor": " i5-2500K / AMD FX-8350",
+      "memory": "16 GB RAM",
+      "graphics": "NVIDIA GeForce GTX 1060 6GB",
+      "storage": "30 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 635,
     "title": "Heartopia",
     "thumbnail": "https://www.freetogame.com/g/635/thumbnail.jpg",
     "short_description": "A free-to-play life simulation game for multiple players.",
-    "description": "A free-to-play life simulation game for multiple players.",
+    "description": "Heartopia is a life simulation game created by XD featuring online play. Players create a character and move into a small town that can host up to 12 players, each with their own customizable land and houses. Players help out each other and the local citizens of the town, engage in fun activities, and uncover the mysteries behind the town and the island it’s on. Players pick up hobbies: gardening, cooking, fishing, pet raising, and more, all of which help in building the ultimate home. Players have a lot of options for creating their dream home, expanding their property, and designing the interior and exterior to their liking. Players can even ask their friends in-game to help them build their dream house. Dress up your characters with a variety of outfits obtained via the town store or the game’s gacha system. Adopt cute animals. Go fishing, explore, and play mini games. Players can even throw parties and invite their friends.",
     "game_url": "https://www.freetogame.com/open/heartopia",
     "genre": "Social",
     "platform": "PC (Windows)",
@@ -1476,15 +1522,21 @@
     "release_date": "2026-01-16",
     "freetogame_profile_url": "https://www.freetogame.com/heartopia",
     "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "minimum_system_requirements": {
+      "os": "Windows 10",
+      "processor": "Intel Core i5 2500 or AMD FX-4350",
+      "memory": "8 GB RAM",
+      "graphics": "Nvidia GTX 660Ti or AMD R9 270",
+      "storage": "10 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 631,
     "title": "Reign of Guilds",
     "thumbnail": "https://www.freetogame.com/g/631/thumbnail.jpg",
     "short_description": "An open-world MMORPG inspired by old-school games like Ultima Online and EverQuest",
-    "description": "An open-world MMORPG inspired by old-school games like Ultima Online and EverQuest",
+    "description": "Reign of Guilds is an open-world MMORPG inspired by old-school games like Ultima Online and EverQuest. Players start out by choosing one of fourteen professions and then create their own build using a wide selection of skills, spells, and equipment. They can then further define their build using buffs and items. Once in the world, players will find that their actions have an impact. If they trade with NPCs, it will affect their prices. Killing mobs has an impact on the population. Even completing quests will have an impact. And since this is an MMO, each player will feel the effects of other players' actions. The game offers a robust crafting and gathering system and a related market. For players who’d rather not deal with the market, there’s also the possibility of finding items they need by seeking out hidden merchants, abandoned homesteads, and the like. The game world is broken up into zones with different danger levels. Green zones are safe. Yellow Zones are neutral, and killing others will cost karma. Karma lost becomes experience and items lost upon death. Black zones are dangerous areas where players are fighting for resources, and as a result, the karma isn’t impacted. But experience and items are lost upon death anyway. Finally, Red Zones are war areas, so death is to be expected but not punished.",
     "game_url": "https://www.freetogame.com/open/reign-of-guilds",
     "genre": "MMORPG",
     "platform": "PC (Windows)",
@@ -1492,16 +1544,26 @@
     "developer": "Atlant Games Ltd",
     "release_date": "2025-11-26",
     "freetogame_profile_url": "https://www.freetogame.com/reign-of-guilds",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/631/reign-of-guilds-1.jpg",
+      "https://www.freetogame.com/g/631/reign-of-guilds-2.jpg",
+      "https://www.freetogame.com/g/631/reign-of-guilds-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 x64",
+      "processor": "Intel Core i3, comparable AMD",
+      "memory": "8 GB RAM",
+      "graphics": "GeForce GTX1050 2GB / AMD RX560 2GB",
+      "storage": "60 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 621,
     "title": "2XKO",
     "thumbnail": "https://www.freetogame.com/g/621/thumbnail.jpg",
     "short_description": "A free-to-play 2v2 fighting game set in the League of Legends universe.",
-    "description": "A free-to-play 2v2 fighting game set in the League of Legends universe.",
+    "description": "Take your favorite League of Legends characters, put them in a 2v2 fighting game, and you'll have 2XKO. The game features a roster of well-known characters from Riot Games' popular IP, such as Jinx, Ahri, Teemo, and Ekko — all with an ability kit inspired by their MOBA counterparts. The game is built with 2v2 gameplay in mind. As a result, players who want to play in 1v1 matches will find themselves controlling two characters at once. In combat, players use modifiers known as Fuses to enhance gameplay. These are chosen at the beginning of a match and can't be changed once the match is underway. As with any Riot game, 2XKO features several cosmetics for players. These include skins, emotes, stickers, and more.",
     "game_url": "https://www.freetogame.com/open/2xko",
     "genre": "Fighting",
     "platform": "PC (Windows)",
@@ -1509,16 +1571,26 @@
     "developer": "Riot Games",
     "release_date": "2025-10-07",
     "freetogame_profile_url": "https://www.freetogame.com/2xko",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/621/2xko-1.jpg",
+      "https://www.freetogame.com/g/621/2xko-2.jpg",
+      "https://www.freetogame.com/g/621/2xko-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10",
+      "processor": "Intel: i7-4790",
+      "memory": "8GB",
+      "graphics": "NVidia: GTX 960 @1080p",
+      "storage": "?"
+    },
+    "detail_enriched": true
   },
   {
     "id": 622,
     "title": "Blue Protocol: Star Resonance",
     "thumbnail": "https://www.freetogame.com/g/622/thumbnail.jpg",
     "short_description": "A free-to-play open-world anime MMORPG.",
-    "description": "A free-to-play open-world anime MMORPG.",
+    "description": "Explore the vast anime open-world of Magna with your friends in Shanghai Bokura Network Technology’s MMORPG Blue Protocol: Star Resonance. Create your own character using the game’s robust customization and go even further with your choice of outfits and styles. Choose any fighting style. Don’t worry about getting stuck, as you can swap at any time. It’s an MMORPG, so get out there and make friends you can rely on when fighting the big bosses. Form or join a guild. Take part in social activities like dances and watching fireworks. Explore the world together and take part in raids. The game offers players a selection of casual content as well as combat content, so everyone should be able to find something they enjoy doing.",
     "game_url": "https://www.freetogame.com/open/blue-protocol-star-resonance",
     "genre": "MMORPG",
     "platform": "PC (Windows)",
@@ -1526,16 +1598,26 @@
     "developer": "Shanghai Bokura Networkd Technology",
     "release_date": "2025-10-09",
     "freetogame_profile_url": "https://www.freetogame.com/blue-protocol-star-resonance",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/622/blue-protocol-1.jpg",
+      "https://www.freetogame.com/g/622/blue-protocol-2.jpg",
+      "https://www.freetogame.com/g/622/blue-protocol-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 64-bit",
+      "processor": "Intel i7-8700 or AMD Ryzen 5 3600 or better",
+      "memory": "16 GB RAM",
+      "graphics": "NVIDIA GeForce GTX 1060 6GB or AMD Radeon RX 580 or better",
+      "storage": "35 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 623,
     "title": "Raven2",
     "thumbnail": "https://www.freetogame.com/g/623/thumbnail.jpg",
     "short_description": "A free-to-play open-world MMORPG.",
-    "description": "A free-to-play open-world MMORPG.",
+    "description": "Raven2 is a free-to-play open-world MMORPG developed and published by Netmarble. Described as a “brutal dark fantasy” the game features classes that fit well with the environment, such as Assassin, Night Ranger, Destroyer, and Deathbringer, among others. Players can customize their characters using a customization system that caters to their visual tastes and style. In the game’s story, players take on the role of a member of a Special Corps bearing what’s known as a “Cursed Stigma”. They’ll investigate strange phenomena taking place across the world, vanquishing demons and uncovering the world’s secrets. In addition to the story content, the game offers large scale PvP. This is in the form of guild battles.",
     "game_url": "https://www.freetogame.com/open/raven2",
     "genre": "MMORPG",
     "platform": "PC (Windows)",
@@ -1543,16 +1625,26 @@
     "developer": "Netmarble",
     "release_date": "2025-10-22",
     "freetogame_profile_url": "https://www.freetogame.com/raven2",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/623/raven2-1.jpg",
+      "https://www.freetogame.com/g/623/raven2-2.jpg",
+      "https://www.freetogame.com/g/623/raven2-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 (64-bit) or later",
+      "processor": "Intel i5 (3.0GHz) / Ryzen 5 (3.0GHz) or higher",
+      "memory": "16 GB",
+      "graphics": "GTX 960",
+      "storage": ""
+    },
+    "detail_enriched": true
   },
   {
     "id": 625,
     "title": "Superball",
     "thumbnail": "https://www.freetogame.com/g/625/thumbnail.jpg",
     "short_description": "A free-to-play futuristic sports game.",
-    "description": "A free-to-play futuristic sports game.",
+    "description": "Compete in fast-paced 3v3 football matches of a different kind in Pathea Games’ free-to-play competitive sports game Superball. Choose from a variety of heroes, each with their own unique abilities. Work together as a team filling the role of goalkeeper, midfielder, or forward in matches that take approximately five minutes to complete while enjoying the cyberpunk feel of the game’s arenas. To win, players will need to work together to combine their characters’ unique abilities to execute the best moves. They’ll want to be careful, though, as each character has their own weaknesses as well. As players level up, they’ll improve their equipment and earn accessories, allowing them to show off their own style while playing.",
     "game_url": "https://www.freetogame.com/open/superball",
     "genre": "Sports",
     "platform": "PC (Windows)",
@@ -1560,16 +1652,26 @@
     "developer": "Pathea Games",
     "release_date": "2025-10-28",
     "freetogame_profile_url": "https://www.freetogame.com/superball",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/625/superball-1.jpg",
+      "https://www.freetogame.com/g/625/superball-2.jpg",
+      "https://www.freetogame.com/g/625/superball-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": " Windows 7+ / 8.1 / 10 64 bit",
+      "processor": "Intel Core i5-4590",
+      "memory": " 8 GB RAM",
+      "graphics": "Nvidia GeForce GTX760",
+      "storage": "15 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 616,
     "title": "Warborne Above Ashes",
     "thumbnail": "https://www.freetogame.com/g/616/thumbnail.jpg",
     "short_description": "A free-to-play PvP-centric MMO.",
-    "description": "A free-to-play PvP-centric MMO.",
+    "description": "Developed and published by Qooland, Warborne Above Ashes is a free-to-play full-time PvP MMO that allows players to jump in at any time and get their competitive fix in a wide range of combat. The game promises that players will always find someone to battle with, whether it be 1v1 matches or 100v100 group battles. Players can take part in cross-faction territory battles and find opportunities for combat in the form of solo combat, revenge missions, and multi-faction melee. As the game doesn’t rely on linear quests, classes, or other methods of standard progression, players can easily hop into the game and get going. Character creation takes only about 30 minutes, and then players can join the fights anywhere. To aid in their fights, players can recruit more than 40 Drifters and combine over 100 gear pieces using 12 different sets. Players can also choose their own vehicles and other useful items to create their own playstyle. Players also have access to a cross-server trading hub and can easily trade the items and accumulate wealth.",
     "game_url": "https://www.freetogame.com/open/warborne-above-ashes",
     "genre": "MMO",
     "platform": "PC (Windows)",
@@ -1577,16 +1679,26 @@
     "developer": "Qooland",
     "release_date": "2025-09-19",
     "freetogame_profile_url": "https://www.freetogame.com/warborne-above-ashes",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/616/warborne-above-ashes-1.jpg",
+      "https://www.freetogame.com/g/616/warborne-above-ashes-2.jpg",
+      "https://www.freetogame.com/g/616/warborne-above-ashes-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 (64 bit)/Windows 11 (64 bit)",
+      "processor": "Intel Core i5 8600 / AMD Ryzen 5 1500X",
+      "memory": "16 GB RAM",
+      "graphics": " NVIDIA GeForce GTX 1060 / AMD Radeon RX 5500 XT",
+      "storage": "15 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 617,
     "title": "Eterspire",
     "thumbnail": "https://www.freetogame.com/g/617/thumbnail.jpg",
     "short_description": "A free-to-play, cross-platform MMORPG.",
-    "description": "A free-to-play, cross-platform MMORPG.",
+    "description": "Originally an exclusively mobile game, with the recent PC launch, Stonehollow Workshop’s Eterspire is now a fully cross-platform MMORPG. The game features a handcrafted world with customizable characters, co-op PvE trials, collectible gear, and more. Players can work together to defeat bosses and earn rare items and experience, or compete against each other in wave after wave of the Bastion Challenge. As players grind for and collect gear, they can convert it into cosmetic items using crafting, allowing them to create a look all their own. The game also offers plenty of social interaction with chat, trade, and party systems, as well as contests and community events. As for the world itself, Aetera is filled with everything from forests to deserts, where players can meet all kinds of new characters. New content drops every two weeks, so there’s always something to do.",
     "game_url": "https://www.freetogame.com/open/eterspire",
     "genre": "MMORPG",
     "platform": "PC (Windows)",
@@ -1594,16 +1706,26 @@
     "developer": "Stonehollow Workshop",
     "release_date": "2025-09-15",
     "freetogame_profile_url": "https://www.freetogame.com/eterspire",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/617/eterspire-1.jpg",
+      "https://www.freetogame.com/g/617/eterspire-2.jpg",
+      "https://www.freetogame.com/g/617/eterspire-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 (64-bit)",
+      "processor": "Intel Core i3 @ 2.40 GHz or equivalent",
+      "memory": "6 GB RAM",
+      "graphics": "Intel HD Graphics or better",
+      "storage": "10 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 618,
     "title": "skate.",
     "thumbnail": "https://www.freetogame.com/g/618/thumbnail.jpg",
     "short_description": "The latest, free-to-play, entry in the Skate franchise.",
-    "description": "The latest, free-to-play, entry in the Skate franchise.",
+    "description": "Grab your board and head to the streets, rooftops, and anywhere else in San Vansterdam you think would make for a good place to show off your skills in Full Circle’s “skate.”. The cross-platform multiplayer game is the latest in the Skate franchise, offering players an experience with online PvP and co-op features. It has everything you’d expect from a skateboarding game, such as physics-based stunts, while also including online social features and the ability to explore the game’s world without having to be on the board. When skating, players have access to improved Flick-It controls and are able to take on challenges and earn rewards. When they’d rather chill, they can hop off the board and explore the city, skating with friends in co-op challenges or competing against them. Progress is tracked across platforms, so they always have access to rewards. If they’re feeling creative, they can build new spots to skate using Quick Drop items – and then challenge their friends. Or, they can hang out in one of the city’s parks. with friends in co-op challenges or compete against them. Progress is tracked across platforms, so they always have access to rewards. As for the rewards, player characters are customizable, and players can earn all kinds of goodies to make their character their own, including hats, footwear, and accessories from big brands in skateboarding and street fashion.",
     "game_url": "https://www.freetogame.com/open/skate",
     "genre": "Sports",
     "platform": "PC (Windows)",
@@ -1611,16 +1733,26 @@
     "developer": "Electronic Arts",
     "release_date": "2025-09-16",
     "freetogame_profile_url": "https://www.freetogame.com/skate",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/618/skate-1.jpg",
+      "https://www.freetogame.com/g/618/skate-2.jpg",
+      "https://www.freetogame.com/g/618/skate-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Win 10 64 Bit, non-launch version",
+      "processor": "Intel Core i5-6600k or AMD Ryzen 3 3100",
+      "memory": "8 GB RAM",
+      "graphics": "GeForce GTX 1050 Ti or Radeon RX 460 (4GB)",
+      "storage": "25 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 619,
     "title": "Blade & Soul Heroes",
     "thumbnail": "https://www.freetogame.com/g/619/thumbnail.jpg",
     "short_description": "A free-to-play collectible action MMORPG set in the Blade & Soul universe.",
-    "description": "A free-to-play collectible action MMORPG set in the Blade & Soul universe.",
+    "description": "What led to the world we know from Blade & Soul? Now, players can find out by playing NCSoft’s free-to-play collectible action MMORPG, Blade & Soul Heroes. They’ll experience the world through the eyes of Yusol following the destruction of her clan as she tracks down those responsible and tries to rebuild. Along the way, players will meet many new characters, including younger versions of familiar faces. Blade & Soul Heroes uses a dual combat system that allows players to switch between turn-based and real-time combat. During turn-based combat, all five characters on the player's team will be present on the battlefield. When players switch to real-time combat, a single hero will be used in fights with the other four characters supporting them. Players have more than 40 Heroes to build their team from.",
     "game_url": "https://www.freetogame.com/open/blade-soul-heroes",
     "genre": "MMORPG",
     "platform": "PC (Windows)",
@@ -1628,16 +1760,26 @@
     "developer": "NCSoft",
     "release_date": "2025-09-24",
     "freetogame_profile_url": "https://www.freetogame.com/blade-soul-heroes",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/619/blade-and-soul-heroes-1.jpg",
+      "https://www.freetogame.com/g/619/blade-and-soul-heroes-2.jpg",
+      "https://www.freetogame.com/g/619/blade-and-soul-heroes-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 64-bit v1607+",
+      "processor": "Intel i5-6500 or AMD Ryzen 5 1600",
+      "memory": "8 GB RAM",
+      "graphics": "GeForce GTX 1060 3G or AMD Radeon RX 480 8G or INTEL® Arc A380 (6GB, Alchemist)",
+      "storage": "35 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 632,
     "title": "Dragon Ball Gekishin Squadra",
     "thumbnail": "https://www.freetogame.com/g/632/thumbnail.jpg",
     "short_description": "A free-to-play MOBA featuring all your favorite Dragon Ball characters.",
-    "description": "A free-to-play MOBA featuring all your favorite Dragon Ball characters.",
+    "description": "Billed as the “first team-oriented free-to-play game” made using the Dragon Ball IP, Dragon Ball Gekishin Squadra allows players to build teams from all their favorite Z Warriors and their enemies (or in many cases, frienemies) to compete in 4v4 battles. The cross-platform MOBA features top-down gameplay in three different modes: Standard Battle, Land Grab, and Finders Keepers. Standard Battle has players eliminating the Gods of Destruction in order to claim the Dragon Ball. This mode features a “Divine Draw” at the beginning that applies two special rules to the match, affecting battle. During battle, players also make use of “Divine Combo Cards” to apply perks to their characters. Land Grab requires players to capture and hold three points in order to generate points. The match ends when one team earns 500 points. And in Finders Keepers, teams are designated either attack or defense. The attack team works to locate hidden treasure while the defending team tries to keep them from locating it. Similar to most MOBAs, Dragon Ball Gekishin Squadra divides characters into three roles: Damage, Tank, and Technical. Technical provides support. As players progress, in each round, they can upgrade their character, unlocking new attacks and abilities. Players can also make the characters their own, customizing them with skins, animation enhancements, and more.",
     "game_url": "https://www.freetogame.com/open/dragon-ball-gekishin-squadra",
     "genre": "MOBA",
     "platform": "PC (Windows)",
@@ -1645,16 +1787,26 @@
     "developer": "GANBARION Co., Ltd.",
     "release_date": "2025-09-09",
     "freetogame_profile_url": "https://www.freetogame.com/dragon-ball-gekishin-squadra",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/632/dragon-ball-gekishin-squadra-1.jpg",
+      "https://www.freetogame.com/g/632/dragon-ball-gekishin-squadra-2.jpg",
+      "https://www.freetogame.com/g/632/dragon-ball-gekishin-squadra-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 11",
+      "processor": "Intel Core i3-8100 /AMD Ryzen3 3100",
+      "memory": "8 GB RAM",
+      "graphics": "Nvidia GeForce GTX 650 [1 GB] /AMD Radeon R9 270 [2 GB]",
+      "storage": "9 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 613,
     "title": "Dfiance",
     "thumbnail": "https://www.freetogame.com/g/613/thumbnail.jpg",
     "short_description": "A free-to-play tactical card game.",
-    "description": "A free-to-play tactical card game.",
+    "description": "A free-to-play tactical card game from the developer/publisher of the same name, Dfiance is intended to offer players fast-paced, unique card battles. The game is built with a fantasy theme and has players building armies with their decks and leading players into battle. Decks can be built with cards that players win through play. At the same time, they can unlock new tactics. The devs promise no pay-to-win, with skill being the deciding factor in matches. Players will need to take control of the field and outplay their opponents. The game features ranked PvP battles and weekend tournaments. In addition, there’s a Spectator Mode for watching the top players. Dfiance is available to download via Steam.",
     "game_url": "https://www.freetogame.com/open/dfiance",
     "genre": "Card Game",
     "platform": "PC (Windows)",
@@ -1662,16 +1814,26 @@
     "developer": "Dfiance",
     "release_date": "2025-08-04",
     "freetogame_profile_url": "https://www.freetogame.com/dfiance",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/613/dfiance-1.jpg",
+      "https://www.freetogame.com/g/613/dfiance-2.jpg",
+      "https://www.freetogame.com/g/613/dfiance-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 64bit",
+      "processor": "x64 architecture with SSE2",
+      "memory": "1 GB RAM",
+      "graphics": "DX11, DX12 capable",
+      "storage": "1200 MB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 614,
     "title": "Dungeon Stalker",
     "thumbnail": "https://www.freetogame.com/g/614/thumbnail.jpg",
     "short_description": "A free-to-play dungeon crawler with survival elements.",
-    "description": "A free-to-play dungeon crawler with survival elements.",
+    "description": "OneUniverse combines RPG dungeon crawling with survival games in its PvEvP title, Dungeon Stalkers. Players take on the role of a Dungeon Stalker, choosing from a roster with their own unique stories, and explore dungeons to find treasure and experience the game’s story. As they progress, players will fight alongside companions and grow stronger. They’ll need to, as the dungeons they’re exploring are even more dangerous due to a witch’s curse. Each Stalker has their own unique skills. During their dungeon runs, players will be able to acquire rare and legendary weapons to defeat both the monsters and other stalkers in the dungeon. Of course, the objective is to make it out alive and bring all that sweet loot with them. In order to make it out, players will also have to contend with the witch’s curses. Although perhaps they can turn them to their benefit. Players need to keep in mind that armor is incredibly important in Dungeon Stalkers. Worn or destroyed armor makes everything even more dangerous. So, keep it maintained.",
     "game_url": "https://www.freetogame.com/open/dungeon-stalker",
     "genre": "Dungeon Crawler",
     "platform": "PC (Windows)",
@@ -1679,16 +1841,26 @@
     "developer": "OneUniverse",
     "release_date": "2025-08-13",
     "freetogame_profile_url": "https://www.freetogame.com/dungeon-stalker",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/614/dungeon-stalkers-1.jpg",
+      "https://www.freetogame.com/g/614/dungeon-stalkers-2.jpg",
+      "https://www.freetogame.com/g/614/dungeon-stalkers-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 64-bit",
+      "processor": "Intel® Core i3-3225",
+      "memory": "8 GB RAM",
+      "graphics": "NVIDIA® GeForce GTX 1060",
+      "storage": "10 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 611,
     "title": "Mecha BREAK",
     "thumbnail": "https://www.freetogame.com/g/611/thumbnail.jpg",
     "short_description": "A team-based third-person shooter featuring mechs.",
-    "description": "A team-based third-person shooter featuring mechs.",
+    "description": "Following a mass catastrophe, humanity is doing what it can to recover. Luckily, a new mineral has been discovered that can aid in that recovery. Unluckily, that same mineral is also a threat to what’s left of the livable spaces on Earth, as it is capable of multiplying at a rate that will consume the planet.</p> <p>In Amazing Seasun Games’ mech-themed third-person shooter Mecha BREAK, players take on the role of mech pilots in the S.H.A.D.O.W. organization in order to uncover the mysteries of the mineral known as Corite and find a way to protect what remains of civilization. Players can choose from five types of mechs: assault, melee, sniper, reconnaissance, or support to team up with others in a variety of battle modes. These include 3v3, 6v6, and PvPvE extraction. The extraction mode can be played solo or in squads consisting of up to three players. Mechs aren’t just armed with guns. Players can choose to fight using weapons ranging from a battle-axe to a laser sword. Of course, there are projectiles and lasers as well. In the extraction mode, they’ll fight for supplies, secure zones, and contend with Pulse Storms. As they progress, players can customize their mechs with special paint jobs, insignias, and more. When not fighting, they can explore their S.H.A.D.O.W. hangar, recruit allies, and more.",
     "game_url": "https://www.freetogame.com/open/mecha-break",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -1696,16 +1868,26 @@
     "developer": "Amazing Seasun Games",
     "release_date": "2025-07-01",
     "freetogame_profile_url": "https://www.freetogame.com/mecha-break",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/611/mecha-break-1.jpg",
+      "https://www.freetogame.com/g/611/mecha-break-2.jpg",
+      "https://www.freetogame.com/g/611/mecha-break-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 64-bit",
+      "processor": "Intel Core i5-6500/AMD Ryzen 3 1300X or above",
+      "memory": "8 GB RAM",
+      "graphics": "NVIDIA GeForce GTX 1650/AMD Radeon RX 570 or above",
+      "storage": "60 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 612,
     "title": "Terminull Brigade",
     "thumbnail": "https://www.freetogame.com/g/612/thumbnail.jpg",
     "short_description": "A free-to-play third-person looter-shooter with customizable characters.",
-    "description": "A free-to-play third-person looter-shooter with customizable characters.",
+    "description": "A futuristic action-roguelike hero shooter set in The Nullverse, Terminull Brigade casts players in the role of Rogueteers to fight the shadow algorithms. The Nullverse is broken up into smaller Nullverses, each featuring its own enemies and biomes. Players can expect random challenges and rewards as they explore these areas and experience the game’s story. Terminull Brigade allows players to go solo or team up in online co-op, the latter offering the obvious benefit of numbers when dealing with enemies and the bosses at the end of each dive. Whether going alone or together, it is important to choose the right Rogueteer, as each boasts its own playstyle and signature moves that can be enhanced using a talent tree and customizable mods. At the end of each battle, players will earn more gear that can be used to enhance their Rogueteer – even if they lose.",
     "game_url": "https://www.freetogame.com/open/terminull-brigade",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -1713,16 +1895,26 @@
     "developer": "Pew Pew Games",
     "release_date": "2025-07-29",
     "freetogame_profile_url": "https://www.freetogame.com/terminull-brigade",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/612/terminull-brigade-1.jpg",
+      "https://www.freetogame.com/g/612/terminull-brigade-2.jpg",
+      "https://www.freetogame.com/g/612/terminull-brigade-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10（64bit）",
+      "processor": "Intel(R) Core(TM) i5-7500/AMD Ryzen(TM) 5 1400",
+      "memory": "16 GB RAM",
+      "graphics": " NVIDIA GeForce GTX 1650，AMD Radeon RX 580",
+      "storage": "24 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 633,
     "title": "Umamusume: Pretty Derby",
     "thumbnail": "https://www.freetogame.com/g/633/thumbnail.jpg",
     "short_description": "A free-to-play gacha-style sports game featuring racing horse-girls.",
-    "description": "A free-to-play gacha-style sports game featuring racing horse-girls.",
+    "description": "Umamusume: Pretty Derby is a free-to-play anime-styled gacha sports game in which players collect and race anthropomorphic horse girls. The girls, who are named and modeled after real race horses in Japan, race on tracks designed to replicate the real-world tracks those horses race on. The in-game horse girls also have the same racing records as their real-life counterparts. Players take on the role of “trainers”, raising and training the Umamusume or “trainee” for races. The Umamusume are obtained via the game’s gacha system along with support cards that offer bonuses and skills. Players choose a trainee, support cards, and a scenario, and work toward goals with each action taking half a month, based on a real racing schedule, and requiring planning. As players complete or fail different goals and reach different stat totals, they’ll earn potential skills, or “sparks,” that can be passed down as “legacies” and used in future attempts. In addition to the main Career mode, Umamusume: Pretty Derby also features PvP in the form of Team Trials and Champion’s Meeting races, where players compete against each other for rewards. There’s also a Legend Races mode that allows players to compete against the best, earning rewards and upgrading trainees.",
     "game_url": "https://www.freetogame.com/open/umamusume-pretty-derby",
     "genre": "Sports",
     "platform": "PC (Windows)",
@@ -1730,16 +1922,26 @@
     "developer": "Cygames, Inc.",
     "release_date": "2025-06-24",
     "freetogame_profile_url": "https://www.freetogame.com/umamusume-pretty-derby",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/633/umamusume-pretty-derby-1.jpg",
+      "https://www.freetogame.com/g/633/umamusume-pretty-derby-2.jpg",
+      "https://www.freetogame.com/g/633/umamusume-pretty-derby-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 11",
+      "processor": "Core i3-4360 / AMD A8-7650K",
+      "memory": "8 GB RAM",
+      "graphics": "GeForce GTX 750Ti / Radeon R7 250X",
+      "storage": "11 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 609,
     "title": "Crystal Of Atlan",
     "thumbnail": "https://www.freetogame.com/g/609/thumbnail.jpg",
     "short_description": "A magicpunk MMORPG from Nuverse.",
-    "description": "A magicpunk MMORPG from Nuverse.",
+    "description": "Explore a magicpunk work in Nuverse’s MMO action RPG, Crystal of Atlan. The game takes players on a journey through a world that combines magic and technology as they explore dungeons, fight bosses, challenge other players, and help out where they can. Players will start as one of five classes and quickly branch out into a selection of classes, creating a total of over a dozen classes in the game. Each class offers its own style to the game’s combat, taking advantage of the ability to execute in-air moves. In addition to ongoing story content, Crystal of Atlan also offers PvP in both 3v3 and 1v1 modes that take advantage of the game’s combat system. Players can also participate in team battles in various multiplayer events such as co-op dungeons and the fleet system.",
     "game_url": "https://www.freetogame.com/open/crystal-of-atlan",
     "genre": "MMORPG",
     "platform": "PC (Windows)",
@@ -1747,16 +1949,26 @@
     "developer": "Nuverse",
     "release_date": "2025-05-26",
     "freetogame_profile_url": "https://www.freetogame.com/crystal-of-atlan",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/609/crystal-of-atlan-1.jpg",
+      "https://www.freetogame.com/g/609/crystal-of-atlan-2.jpg",
+      "https://www.freetogame.com/g/609/crystal-of-atlan-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows10 64bit",
+      "processor": "Intel Core i5 （9th generation)",
+      "memory": "8G",
+      "graphics": "GTX750ti",
+      "storage": "50G"
+    },
+    "detail_enriched": true
   },
   {
     "id": 610,
     "title": "Splitgate: Arena Reloaded",
     "thumbnail": "https://www.freetogame.com/g/610/thumbnail.jpg",
     "short_description": "A free-to-play shooter using portals.",
-    "description": "A free-to-play shooter using portals.",
+    "description": "Portals and guns. What more could you want in your free-to-play team shooter? That’s exactly what 1047 Games’ Splitgate: Arena Reloaded provides. Players utilize the portals in combat, attempting to outmaneuver each other. Portals can be chained, used to dodge attacks, and do any number of other things. The players who develop their skills using the portals will be the ones to come out on top. The game features three factions, each representatives of one of the planets in our solar system: Earth, Mars, and Venus. There are several modes for players to choose from. Included are: Arena, Team Deathmatch, Onslaught, The Lab, and others. The most recently added mode is Battle Royale.",
     "game_url": "https://www.freetogame.com/open/splitgate-arena-reloaded",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -1764,16 +1976,26 @@
     "developer": "1047 Games",
     "release_date": "2025-05-22",
     "freetogame_profile_url": "https://www.freetogame.com/splitgate-arena-reloaded",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/610/splitgate-2-1.jpg",
+      "https://www.freetogame.com/g/610/splitgate-2-2.jpg",
+      "https://www.freetogame.com/g/610/splitgate-2-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows® 10 64 Bit",
+      "processor": "Intel® Core™ i3-6100 / Core™ i5-2500K or AMD Ryzen™ 3 1200",
+      "memory": "8 GB RAM",
+      "graphics": "NVIDIA® GeForce® GTX 1050",
+      "storage": "27 GB"
+    },
+    "detail_enriched": true
   },
   {
     "id": 606,
     "title": "Steel Hunters",
     "thumbnail": "https://www.freetogame.com/g/606/thumbnail.jpg",
     "short_description": "A post-apocalyptic extraction shooter with giant mechs.",
-    "description": "A post-apocalyptic extraction shooter with giant mechs.",
+    "description": "In a post-apocalyptic world, mechanical giants known as Hunters are used to fight for resources on an abandoned Earth. In Wargaming’s extraction shooter Steel Hunters, players play as one of these hunters, each with its own playstyle, weapons, gear, and mods. Each also has its own unique progression system. As players perfect playing as their Hunter of choice, they can find ways to use their skills in conjunction with their teammates. During gameplay, players collect boosters to gain an advantage over their opponents. In addition, the game offers players a full giant mech feel by allowing them to smash through buildings and other structures. It’s probably a good thing no one is still living on Earth. Players will also have to contend with the game’s AI in PvE encounters as they try to make their way to the extraction point.",
     "game_url": "https://www.freetogame.com/open/steel-hunters",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -1781,16 +2003,26 @@
     "developer": "Wargaming",
     "release_date": "2025-04-02",
     "freetogame_profile_url": "https://www.freetogame.com/steel-hunters",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/606/steel-hunters-1.jpg",
+      "https://www.freetogame.com/g/606/steel-hunters-2.jpg",
+      "https://www.freetogame.com/g/606/steel-hunters-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 64-bit",
+      "processor": "Intel Core i5 8400 / AMD Ryzen 5 2600",
+      "memory": "16 GB ",
+      "graphics": "NVIDIA GeForce RTX 2060 / AMD Radeon Vega 64",
+      "storage": "32 GB"
+    },
+    "detail_enriched": true
   },
   {
     "id": 607,
     "title": "The Lost Glitches",
     "thumbnail": "https://www.freetogame.com/g/607/thumbnail.jpg",
     "short_description": "A cyberpunk RPG trading card game from Honig Studios.",
-    "description": "A cyberpunk RPG trading card game from Honig Studios.",
+    "description": "Described as a “Techno Optimist Trading Card Game with RPG progression”, Honig Studios' The Lost Glitches allows players to create their own story using their cards. The game features more than 3000 cards that players can collect. It also offers the traditional ranked play as well as a monthly season system that rewards players with booster packs based on their rank. As you’d expect from an RPG, the game offers players a set progression system. It features 3 skill trees, each with 20+ skills. Story-wise, the game features a cyberpunk setting – as the devs put it, a world that “feels like it’s been patched together from old code, forgotten dreams, and neon scraps”. Player progression through the game is designed to take time, and players are required to think in order to win matches. To add extra life to the game, players can design their decks and show off their own style using avatars, card backs, emotes, and effects. The idea is for players to make their own mark on the game.",
     "game_url": "https://www.freetogame.com/open/the-lost-glitches",
     "genre": "Card Game",
     "platform": "PC (Windows)",
@@ -1799,8 +2031,14 @@
     "release_date": "2025-04-29",
     "freetogame_profile_url": "https://www.freetogame.com/the-lost-glitches",
     "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "minimum_system_requirements": {
+      "os": "Windows 10",
+      "processor": "Dual Core CPU - 2.6ghz",
+      "memory": "8 GB RAM",
+      "graphics": "GeForce 560 or higher, AMD Radeon HD 5830 or higher",
+      "storage": "2 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 608,
