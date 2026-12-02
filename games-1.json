@@ -689,7 +689,7 @@
     "title": "Where Winds Meet",
     "thumbnail": "https://www.freetogame.com/g/626/thumbnail.jpg",
     "short_description": "A free-to-play open-world ARPG set in tenth-century China.",
-    "description": "A free-to-play open-world ARPG set in tenth-century China.",
+    "description": "Explore tenth-century China in Everstone Studio and NetEase Games’ open-world ARPG, Where Winds Meet. Featuring MMO elements, the game allows players to design their own character and take up the role of a young sword master (or mistress), exploring the nation following a personal disaster. Travel through the wilderness, villages, and cities. Meet a wide cast of characters. Uncover long-hidden secrets. The game features Wuxia-style combat, allowing players to combine melee, ranged, and stealth depending on the weapons they are using. Those weapons include swords, spears, rope darts, fans, umbrellas, and more. Players can also join different in-game factions to learn even more skills during their travels. Players can choose their difficulty, playstyle, and whether or not to go solo or team up with friends. There are hours of content before the player even leaves the first zone. In addition to combat, players can explore, solve puzzles, take part in leisurely activities, and more.</p> <p>On the monetization front, Everstone went with a large collection of cosmetics – clothes, accessories, and other items that players can obtain through the shop or other means. Some of these items are available through gameplay.",
     "game_url": "https://www.freetogame.com/open/where-winds-meet",
     "genre": "RPG",
     "platform": "PC (Windows)",
@@ -697,16 +697,26 @@
     "developer": "NetEase Games",
     "release_date": "2025-11-14",
     "freetogame_profile_url": "https://www.freetogame.com/where-winds-meet",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/626/where-winds-meet-1.jpg",
+      "https://www.freetogame.com/g/626/where-winds-meet-2.jpg",
+      "https://www.freetogame.com/g/626/where-winds-meet-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10/11 64bit",
+      "processor": "Core i7-7700K / Ryzen 5 1600",
+      "memory": "16 GB RAM",
+      "graphics": "GTX 1060(6GB) / RX 480(8GB)",
+      "storage": "100 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 595,
     "title": "Brighter Shores",
     "thumbnail": "https://www.freetogame.com/g/595/thumbnail.jpg",
     "short_description": "A point-and-click MMORPG from RuneScape's creator, Andrew Gower.",
-    "description": "A point-and-click MMORPG from RuneScape's creator, Andrew Gower.",
+    "description": "A point-and-click style MMORPG from Andrew Gower, the creator of RuneScape. Brighter Shores offers players hundreds of hours of gameplay in a fantasy universe. Players begin their story as a new recruits in the Hopeport town guard where they find themselves forced to deal with problems caused by a harbor storm and local goblins. Discovering magic sources, players will become one of three classes: Cryoknight, Guardian, or Hammermage. They’ll need these powers to stop the corrupting forces in the Hopeforest. In addition to the three classes, Brighter Shores has a long list of professions players can take on. These include fisher, chef, miner, merchant, blacksmith, and more. The game features plenty of story content and places to explore. That said, only Hopeport and Hopeforest are available for free. Players will need to purchase the Premium pass to access additional places. The pass also offers players a unique character name, exclusive offer dyes, and player-to-player trading.",
     "game_url": "https://www.freetogame.com/open/brighter-shores",
     "genre": "MMORPG",
     "platform": "PC (Windows)",
@@ -714,16 +724,26 @@
     "developer": "Fen Research LTD",
     "release_date": "2024-11-06",
     "freetogame_profile_url": "https://www.freetogame.com/brighter-shores",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/595/brighter-shores-1.jpg",
+      "https://www.freetogame.com/g/595/brighter-shores-2.jpg",
+      "https://www.freetogame.com/g/595/brighter-shores-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10/11",
+      "processor": " Intel i3 or AMD equivalent",
+      "memory": "8 GB RAM",
+      "graphics": "DirectX 11 capable graphics with at least 2GB RAM",
+      "storage": "2 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 515,
     "title": "Halo Infinite",
     "thumbnail": "https://www.freetogame.com/g/515/thumbnail.jpg",
     "short_description": "For the first time ever, a free-to-play Halo experience is available in the form of Halo Infinite’s multiplayer.",
-    "description": "For the first time ever, a free-to-play Halo experience is available in the form of Halo Infinite’s multiplayer.",
+    "description": "For the first time ever, a free-to-play Halo experience is available in the form of Halo Infinite’s multiplayer. 343 Industries and Xbox Game Studios made the multiplayer version of the game available separately from the full story campaign, which is available to purchase for $60 to allow everyone to get in on the action. With the multiplayer, players can take part in two different modes: Arena and Big Team Battle. The first returns to Halo’s multiplayer roots with on-map equipment and 4-player squads. Big Team Battle allows players to mix and match weapons, vehicles and equipment to create a unique combat experience. The game also offers players the ability to customize their Spartan with cosmetic items. Of course, those with the campaign will have access to extra options. Even more can be found in the game’s battle pass which also introduces new modes and maps, as well as community-focused content.",
     "game_url": "https://www.freetogame.com/open/halo-infinite",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -731,16 +751,26 @@
     "developer": "343 Industries",
     "release_date": "2021-11-15",
     "freetogame_profile_url": "https://www.freetogame.com/halo-infinite",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/515/Halo-Infinite-1.jpg",
+      "https://www.freetogame.com/g/515/Halo-Infinite-2.jpg",
+      "https://www.freetogame.com/g/515/Halo-Infinite-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 RS5 x64",
+      "processor": "AMD Ryzen 5 1600 or Intel i5-4440",
+      "memory": "8 GB RAM",
+      "graphics": "AMD RX 570 or Nvidia GTX 1050 Ti",
+      "storage": "50 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 466,
     "title": "Valorant",
     "thumbnail": "https://www.freetogame.com/g/466/thumbnail.jpg",
     "short_description": "Test your mettle in Riot Games’ character-based FPS shooter Valorant.",
-    "description": "Test your mettle in Riot Games’ character-based FPS shooter Valorant.",
+    "description": "Test your mettle in Riot Games’ character-based FPS shooter Valorant. Boasting over 10 Agents (the game’s characters) and several map options, Valorant pits players against each other in 5v5 matchups. Players won’t just use guns but also special, sometimes paranormal, abilities. Agents come from all around t he world, each bringing something unique to one of the four classes. Each has four abilities – some gun-oriented, and others tied to their unique skills. The game’s maps range from the desert-like split map, to a monastery, to a city, and finally an old European town. Some of the maps are focused on destruction, while others feature verticality or are dedicated to gameplay like site control. Players also have a rather large arsenal of weapons to work with ranging from a knife to pistols, shotguns, automatic weapons, and the like.",
     "game_url": "https://www.freetogame.com/open/valorant",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -748,16 +778,27 @@
     "developer": "Riot Games",
     "release_date": "2020-06-02",
     "freetogame_profile_url": "https://www.freetogame.com/valorant",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/466/valorant-1.jpg",
+      "https://www.freetogame.com/g/466/valorant-2.jpg",
+      "https://www.freetogame.com/g/466/valorant-3.jpg",
+      "https://www.freetogame.com/g/466/valorant-4.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 7/8/10",
+      "processor": "Intel Core 2 Duo E8400",
+      "memory": "4 GB RAM",
+      "graphics": "Intel HD 4000",
+      "storage": "?"
+    },
+    "detail_enriched": true
   },
   {
     "id": 467,
     "title": "Phantasy Star Online 2",
     "thumbnail": "https://www.freetogame.com/g/467/thumbnail.jpg",
     "short_description": "Welcome to ARKS, and elite task force searching dangerous planets for the corrupted Falspawn in Phantasy Star 2 Online, Sega’s popular, free-to-play sci-fi MMORPG.",
-    "description": "Welcome to ARKS, and elite task force searching dangerous planets for the corrupted Falspawn in Phantasy Star 2 Online, Sega’s popular, free-to-play sci-fi MMORPG.",
+    "description": "Welcome to ARKS, and elite task force searching dangerous planets for the corrupted Falspawn in Phantasy Star 2 Online, Sega’s popular, free-to-play sci-fi MMORPG available on PC (and Xbox One). Featuring four races with different characteristics and status as well as nine classes, PSO2 offers players a great deal of character customization – particularly with the addition of eighteen different weapons that can be enhanced using cosmic energy known as Photons. The game offers players a wide variety of settings ranging from the ARKS ship to different planets filled with different forms of life. The ARKS ship is home to the ARKS, and the place to go to not only get gear and pick up missions, but also simply hang out. Players can even take advantage of personal quarters, a cafe, and a casino. There’s even a bit of nightlife with things like concerts from characters from other Ips. Each of the planets boast their own region types and unique flora and fauna. Explore ruins, underground tunnels, forests, and more. And uncover all kinds of mysteries.",
     "game_url": "https://www.freetogame.com/open/pso2",
     "genre": "MMORPG",
     "platform": "PC (Windows)",
@@ -765,16 +806,26 @@
     "developer": "SEGA",
     "release_date": "2020-05-27",
     "freetogame_profile_url": "https://www.freetogame.com/pso2",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/467/pso2-1.jpg",
+      "https://www.freetogame.com/g/467/pso2-2.jpg",
+      "https://www.freetogame.com/g/467/pso2-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 Version 18362.0 and higher (64-bit)",
+      "processor": "Intel Core 2 Duo E6300 or above",
+      "memory": "2 GB or greater",
+      "graphics": "NVIDIA GeForce 7800 GT, AMD RADEON HD2900 XT",
+      "storage": "80 GB (NTFS file system)"
+    },
+    "detail_enriched": true
   },
   {
     "id": 452,
     "title": "Call of Duty: Warzone",
     "thumbnail": "https://www.freetogame.com/g/452/thumbnail.jpg",
     "short_description": "A standalone free-to-play battle royale and modes accessible via Call of Duty: Modern Warfare.",
-    "description": "A standalone free-to-play battle royale and modes accessible via Call of Duty: Modern Warfare.",
+    "description": "Call of Duty: Warzone is both a standalone free-to-play battle royale and modes accessible via Call of Duty: Modern Warfare. Warzone features two modes — the general 150-player battle royle, and “Plunder”. The latter mode is described as a “race to deposit the most Cash”. In both modes players can both earn and loot cash to be used when purchasing in-match equipment, field upgrades, and more. Both cash and XP are earned in a variety of ways, including completing contracts. An interesting feature of the game is one that allows players who have been killed in a match to rejoin it by winning a 1v1 match against other felled players in the Gulag. Of course, being a battle royale, the game does offer a battle pass. The pass offers players new weapons, playable characters, Call of Duty points, blueprints, and more. Players can also earn plenty of new items by completing objectives offered with the pass.",
     "game_url": "https://www.freetogame.com/open/call-of-duty-warzone",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -782,16 +833,27 @@
     "developer": "Infinity Ward",
     "release_date": "2020-03-10",
     "freetogame_profile_url": "https://www.freetogame.com/call-of-duty-warzone",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/452/Call-of-Duty-Warzone-1.jpg",
+      "https://www.freetogame.com/g/452/Call-of-Duty-Warzone-2.jpg",
+      "https://www.freetogame.com/g/452/Call-of-Duty-Warzone-3.jpg",
+      "https://www.freetogame.com/g/452/Call-of-Duty-Warzone-4.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 7 64-Bit (SP1) or Windows 10 64-Bit",
+      "processor": "Intel Core i3-4340 or AMD FX-6300",
+      "memory": "8GB RAM",
+      "graphics": "NVIDIA GeForce GTX 670 / GeForce GTX 1650 or Radeon HD 7950",
+      "storage": "175GB HD space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 21,
     "title": "Destiny 2",
     "thumbnail": "https://www.freetogame.com/g/21/thumbnail.jpg",
     "short_description": "A free-to-play multiplayer Sci-Fi MMOFPS from Bungie.",
-    "description": "A free-to-play multiplayer Sci-Fi MMOFPS from Bungie.",
+    "description": "Get ready to explore the solar system in Bungie’s Destiny 2. The game, available on PS4 and PC, has made the leap to free-to-play — and Steam. This new free version is what player have come to expect from the buy-to-play game, including all of the game’s story, access to all the guardian classes, a selection of multiplayer activities and plenty of new gear. Destiny 2 is set in a sci-fi universe where players must take up the roles of Guardians and protect what’s left of Earth from alien attackers — specifically a race known as the Cabal. The story picks up following a successful attack by the Cabal, during which the Guardians have been stripped of their power and must find a way to regain it. Tem up with friends,take on everything from basic story missions to 3-player strikes and 6-player raids. Enjoy in-game events and challenge other players in different PvP modes, including the traditional deathmatch. The game does include a few purchase options — including the most current expansion and varying amounts of silver for purchasing in-game items.",
     "game_url": "https://www.freetogame.com/open/destiny-2",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -799,16 +861,27 @@
     "developer": "Bungie",
     "release_date": "2019-10-01",
     "freetogame_profile_url": "https://www.freetogame.com/destiny-2",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/21/Destiny-2-1.jpg",
+      "https://www.freetogame.com/g/21/Destiny-2-2.jpg",
+      "https://www.freetogame.com/g/21/Destiny-2-3.jpg",
+      "https://www.freetogame.com/g/21/Destiny-2-4.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows Vista or newer ",
+      "processor": "Core 2 Duo 2.4G or better",
+      "memory": "2 GB RAM",
+      "graphics": "GeForce 9800 GTX+ or Radeon HD 4850",
+      "storage": "10 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 23,
     "title": "Apex Legends",
     "thumbnail": "https://www.freetogame.com/g/23/thumbnail.jpg",
     "short_description": "A free-to-play strategic battle royale game featuring 60-player matches and team-based play.",
-    "description": "A free-to-play strategic battle royale game featuring 60-player matches and team-based play.",
+    "description": "Apex Legends is a free-to-play strategic battle royale featuring 60-player matches and team-based play. Not only do players work together to survive and defeat the other teams, but teammates can also resurrect their fallen comrades provided they use Respawn Beacons. The game makes other changes to the battle royale genre as well, such as the Intelligent Inventory that offers players a way to find exactly what they need, and a new deployment method. Players can choose between eight different “Legends”, this game’s version of heroes or champions. These range from a professional soldier to a holographic trickster. Of course, the requisite meat shield and medic are present in the lineup. Players unlock characters by collecting Legend Tokens. Twelve-thousand tokens are required to unlock one character. Since tokens are earned by playing matches, those who spend the most time in the game will unlock all the characters faster than those who spend less. As with other battle royales, players can purchase packs filled with cosmetics and crafting materials. And, yes, there is a battle pass filled with seasonal cosmetics.",
     "game_url": "https://www.freetogame.com/open/apex-legends",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -816,16 +889,26 @@
     "developer": "Electronic Arts",
     "release_date": "2019-02-04",
     "freetogame_profile_url": "https://www.freetogame.com/apex-legends",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/23/Apex-Legends-1.jpg",
+      "https://www.freetogame.com/g/23/Apex-Legends-2.jpg",
+      "https://www.freetogame.com/g/23/Apex-Legends-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "64-bit Windows 10",
+      "processor": "Intel Core i3-6300 3.8GHz / AMD FX-4350 4.2 GHz Quad-Core Processor",
+      "memory": "6GB",
+      "graphics": "NVIDIA GeForce GT 640 / Radeon HD 7700",
+      "storage": "Minimum 30 GB of free space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 57,
     "title": "Fortnite",
     "thumbnail": "https://www.freetogame.com/g/57/thumbnail.jpg",
     "short_description": "A free-to-play, standalone mode of Epic Game's Fortnite.",
-    "description": "A free-to-play, standalone mode of Epic Game's Fortnite.",
+    "description": "Fortnite Battle Royale is a free-to-play, standalone mode of Epic Game’s Fortnite. The game offers players one giant map that will accommodate 100-player is an all-out PvP battle. Like the game it is spun off from, it also features the ability to build structures and a destructable environment. There’s also a battle bus. Also like the main Fortnite game, Battle Royale is available on several platforms, including PC, PlayStation 4 and Xbox One. Players of other battle royale style games will be able to jump into Fortnite Battle Royale easily. Similar to other games, players are dropped onto an island where they’re tasked with gathering weapons and supplies while eliminating the competition. To make things a bit more difficult, the map size will shrink over time — thanks to a storm — pushing players closer to each other and eliminating their ability to hide. Last man standing wins the battle.",
     "game_url": "https://www.freetogame.com/open/fortnite-battle-royale",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -833,16 +916,26 @@
     "developer": "Epic Games",
     "release_date": "2017-09-26",
     "freetogame_profile_url": "https://www.freetogame.com/fortnite-battle-royale",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/57/Fortnite-Battle-Royale-1.jpg",
+      "https://www.freetogame.com/g/57/Fortnite-Battle-Royale-2.jpg",
+      "https://www.freetogame.com/g/57/Fortnite-Battle-Royale-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Window 7 or later",
+      "processor": "Intel HD 4000",
+      "memory": "4 GB",
+      "graphics": "Core i3 2.4",
+      "storage": "Not defined"
+    },
+    "detail_enriched": true
   },
   {
     "id": 6,
     "title": "Blade and Soul",
     "thumbnail": "https://www.freetogame.com/g/6/thumbnail.jpg",
     "short_description": "A free-to-play martial arts MMORPG that tasks players with learning combination attacks.",
-    "description": "A free-to-play martial arts MMORPG that tasks players with learning combination attacks.",
+    "description": "Blade & Soul is a free-to-play, action combat MMORPG from NCSoft that initially released in 2012 in Korea but finally saw a Western release in January 2016. Blade & Soul is a martial arts inspired MMORPG that tasks players with learning action combat based combination attacks for each class. Currently, there are 7 classes available in the game; Assassin, Blade Master, Destroyer, Force Master, Kung-Fu Master, Summoner, and Blade Dancer. New players will want to research the classes prior to starting a new character since classes fall under various race restrictions when choosing from one of the game’s four currently available races. Blade & Soul’s most notable feature is perhaps the game’s combat. Skills are learned as you level up and are displayed on hotbars in the traditional MMORPG style, but the actual implementation of those skills differs from most other games in the genre. While you will work with “rotations” in combat, it is perhaps better to think of these rotations in the form of “combinations” as each class will have a plethora of skills that can be combined in succession to perform very well animated combination attacks. These combinations may only be two or three buttons or they could be MUCH longer. Unlike other action combat MMOs though, Blade & Soul isn’t going to spoon feed you the combinations by hitting one key to trigger the next strike in the combination. Instead, Blade & Soul requires you to actually learn not only the combination itself, but each ability’s timing, and the required position to execute certain parts of the combination (Your hot bar actually can change based on position. i.e. being knocked down may give you access to abilities that cannot be used while standing). Learning these combination, aiming them appropriately, and reacting to incoming attacks are the key to the game’s fast paced and sometimes complex combat. If you liked TERA’s combat, you’ll probably enjoy Blade & Soul’s quite a bit. Leveling brings the usual grind of story, side, and repeatable quests but the game’s environments change so often and are very well rendered that you won’t get bored by the scenery for quite some time. Transportaion is handled with sprint, glide, and even water walking abilities to speed up any backtracking you may have do. Instant teleports are available by spending in-game currency. Leveling requires completion of quests and along the way players will gain gear that can be upgraded along with your character. Feed equipment that you don’t need to your sword, for example, and you get a sword that levels up as your character does. This primary upgrading mechanic applies to many different gear pieces and keeps players going after loot simply to “feed” their primary equipment. The addition of a “Soul Shield” allows for extra stat customization provided you can find the pieces of the shield you desire. Skills can be further customized at about level 18 (it’s actually a story completion point that triggers this mechanic) by spending points in your martial tome to increase ability effectiveness. If you enjoy dungeons, Blade & Soul has quite a few options for you. Each dungeon (be it a full instance or just a cave on the world map) has numerous difficulty levels and varying party size requirements. This keeps the loot fest rolling as certain dungeons will drop the items needed to “Breakthrough” on your weapon and gear upgrading. The game’s matchmaking system makes finding a party for these runs very easy. Blade & Soul’s PvP is based on two main categories; World PvP and Arena PvP. Arena PvP is a 1v1 or 3v3/6v6 (currently only in Korea) affair. Versus matches are simply queued for while World PvP is based on what your character is wearing. You read that right. World PvP is based on what you are wearing. It’s a creative way to “flag” for PvP. Simply donning the costume of one of the game’s 2 factions makes you able to be attacked by a member of the opposing faction out in the world. Other costumes could turn normally friendly NPCs into enemy NPCs that will attack you on sight. Blade & Soul’s cash shop varies by geographic location but for the most part contains the normal consumables, costumes, and cosmetics. However, some materials are also available in the shop. The multiple shops actually utilize multiple currency types and a currency exchange system is in place to provide free players with a means to acquire cash shop items. A subscription service is also available and provides additional perks to players that opt for the payment.",
     "game_url": "https://www.freetogame.com/open/blade-and-soul",
     "genre": "MMORPG",
     "platform": "PC (Windows)",
@@ -850,16 +943,27 @@
     "developer": "NCSoft",
     "release_date": "2016-01-19",
     "freetogame_profile_url": "https://www.freetogame.com/blade-and-soul",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/6/Blade-and-Soul-1.jpg",
+      "https://www.freetogame.com/g/6/Blade-and-Soul-2.jpg",
+      "https://www.freetogame.com/g/6/Blade-and-Soul-3.jpg",
+      "https://www.freetogame.com/g/6/Blade-and-Soul-4.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows XP",
+      "processor": "Intel Core 2 DUo E6600 2.4 GHz / AMD Athlon 64 X2 Dual Core 4600+",
+      "memory": "2 GB",
+      "graphics": "GeForce 8600 GT / ATI Radeon HD 4650",
+      "storage": "15GB"
+    },
+    "detail_enriched": true
   },
   {
     "id": 212,
     "title": "Brawlhalla",
     "thumbnail": "https://www.freetogame.com/g/212/thumbnail.jpg",
     "short_description": "A free-to-play 2D platform fighter inspired by the Smash Bros.",
-    "description": "A free-to-play 2D platform fighter inspired by the Smash Bros.",
+    "description": "An epic battle awaits you in Brawlhalla, a free-to-play 2D platform fighter from Blue Mammoth Games. Inspired by the Smash Bros. family of Nintendo games, Brawlhalla is a fast-and-furious smash-em-up featuring a bunch of colorful characters and enough tactical depth to satisfy even the most strategic of players. Play offline or online with up to seven other people, and brawl for bragging rights or for dominance in the ranked arena! The warriors of Brawlhalla are a diverse lot. There are Vikings, pirates, cowboys, ninjas, and just about everything in between. All characters have the same basic moves, but weapon drops during matches can shake things up. Each fighter has two weapons he or she can pick up, each with distinctive attacks. Some warriors specialize in close-quarters combat, while others prefer to attack at range. Characters have both heavy and light attacks at their disposal, as well as plenty of aerial acrobatics they can perform. Matches end after a time limit, or when a sufficient number of kills have been reached. Each match in Brawlhalla can be fully customized for length, arena, and number of players. Play online with friends or with random opponents. You can compete in casual matches or take your skills to ranked 1v1 arenas by yourself or in 2v2 with a friend to climb up the ranking ladder. Matches can support up to eight players, in 4v4 team battles, or you can practice alone or against bots to master your moves. Brawlhalla is fully free-to-play, with no hidden costs or microtransactions apart from cosmetic changes. Blue Mammoth Games even gives players the option to refund their purchase, a limited number of times, if they’re unhappy with their selection. Whether you’re a hardcore ladder-climber or a button-mashing brawler, it all adds up to one of the most enjoyable games you’ll find online!",
     "game_url": "https://www.freetogame.com/open/brawlhalla",
     "genre": "Fighting",
     "platform": "PC (Windows)",
@@ -867,16 +971,27 @@
     "developer": "Blue Mammoth Games",
     "release_date": "2015-11-03",
     "freetogame_profile_url": "https://www.freetogame.com/brawlhalla",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/212/Brawlhalla-1.jpg",
+      "https://www.freetogame.com/g/212/Brawlhalla-2.jpg",
+      "https://www.freetogame.com/g/212/Brawlhalla-3.jpg",
+      "https://www.freetogame.com/g/212/Brawlhalla-4.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "?",
+      "processor": "?",
+      "memory": "1 GB RAM ",
+      "graphics": "?",
+      "storage": "75 MB available space "
+    },
+    "detail_enriched": true
   },
   {
     "id": 8,
     "title": "Trove",
     "thumbnail": "https://www.freetogame.com/g/8/thumbnail.jpg",
     "short_description": "A free to play Sandbox massively multiplayer online role-playing game!",
-    "description": "A free to play Sandbox massively multiplayer online role-playing game!",
+    "description": "If you’re thirsting for danger and lusting for loot, then I have just the game for you! Grab your friends, hone your blades and set off for adventure in the free to play Sandbox MMORPG Trove. Developed and published by Trion Worlds, Trove is the story of The Sun Goddess, who has shattered the world into infinite realms. You’re job is to explore build and protect those realms, all in the name of fun! In Trove, you will play as a Knight, Gunslinger, Ice Sage, Dracolyte, Pirate with a Parrot, or any (or all) of the other Classes available to you, while mastering your abilities: from deadly ninja technologies, to deliciously deadly ice cream crushes. You will be able to upgrade your gear to tackle epic challenges and strut your stuff with killer looks, as well! In Trove, you will experience an infinite about of fully destructible realms, on the backs of fire breathing dragons and purrrrrrfectly whiskered Meownts! You’ll jump into action tailored to any skill level as you conquer untamed wilds from the Treasure Isles to Candoria ­ home of the sweet toothed Candy Barbarians. Trove allows you to assemble groups of hardy cube kind and crawl your way through huge dungeons that are unique to each of the realms. You’ll brave deadly minions, bosses and traps in an attempt to liberate powerful armor and weapons, or dip into smaller lairs for single servings of danger which are perfect for solo fun! You’ll also rake in the loot with shimmering hoards of treasure and collectible items, from the deepest and darkest places in Trove. You’ll load up on special gear, costumes, decorations, recipes, crafting ingredients, flying carpets, sea­faring ships, dragons of mighty renown, and more! Build yourself a home, or an entire world ­ cornerstones are personal homes that you are able to build block by block, but they’re also mobile bases. You are able to drop your Cornerstones at specially­ marked plots in any world you’re visiting and viola! Your hand­crafted home ­away­ from­ home will appear, and give you a place to kick back and relax (and craft to your heart’s content). When you build a world, you build an entire new Club World with friends. If you feel like making enormous geodesic domes in the desert, go for it! Magnificent castles in the sky? You can do that as well! The sky’s the limit in the world of Trove! How will you play? Get started for free, today",
     "game_url": "https://www.freetogame.com/open/trove",
     "genre": "MMORPG",
     "platform": "PC (Windows)",
@@ -884,16 +999,27 @@
     "developer": "Trion Worlds",
     "release_date": "2015-07-09",
     "freetogame_profile_url": "https://www.freetogame.com/trove",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/8/trove-1.jpg",
+      "https://www.freetogame.com/g/8/trove-2.jpg",
+      "https://www.freetogame.com/g/8/trove-3.jpg",
+      "https://www.freetogame.com/g/8/trove-4.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Vista 32-bit Service Pack 2 ",
+      "processor": "Intel Core i5-2XXX @ 2.0GHz / AMD Phenom II X4 @ 2.6GHz",
+      "memory": "1 GB RAM",
+      "graphics": "Intel HD Graphics 3000 or better ",
+      "storage": "1 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 13,
     "title": "Guild Wars 2",
     "thumbnail": "https://www.freetogame.com/g/13/thumbnail.jpg",
     "short_description": "A free-to-play MMORPG, the follow-up to ArenaNet's popular Guild Wars.",
-    "description": "A free-to-play MMORPG, the follow-up to ArenaNet's popular Guild Wars.",
+    "description": "Guild Wars 2 is a free-to-play open-world MMORPG, the follow-up to ArenaNet’s popular Guild Wars. Building on that first game’s guiding principles, it offers a huge world to explore, populated with dynamic events that can start at any time and provide excellent variety in gameplay. It also features PvP, both open-world and instanced, dungeons, raiding, storytelling, and everything else you’d expect in a full-featured massively multiplayer online RPG. You’ll choose from among the five races of Tyria – human, norn, charr, sylvari, and asura – and one of several classes. Each class has remarkable versatility, allowing it to fill a number of roles in a party and reducing the need for a full MMO-style “trinity.” Characters have limited skill bars of 10 slots; the first five are determined by your weapon and the second five by skills that you choose: a healing skill, three utility skills, and an elite skill. Different classes have ways to access other skills, and most classes have the ability to swap out weapons, so you’ll still have some variety in exactly what tools you can bring to each fight. The heart of Guild Wars 2 is its open-world content. While there is some static content, in the form of “hearts” that you can complete once for NPCs, most of the game revolves around dynamic events, which spring up in the world at various times and often require large groups of players to complete. There are no traditional quests that require you to speak to NPCs to accept or complete them; instead, you can simply go from event to event, helping the people of Tyria as you see fit. Some events are parts of larger chains that string together and culminate in a giant event against a great threat to Tyria and require a hundred or more players to complete.",
     "game_url": "https://www.freetogame.com/open/guild-wars-2",
     "genre": "MMORPG",
     "platform": "PC (Windows)",
@@ -901,16 +1027,27 @@
     "developer": "ArenaNet",
     "release_date": "2012-08-28",
     "freetogame_profile_url": "https://www.freetogame.com/guild-wars-2",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/13/Guil-Wars-2-1.jpg",
+      "https://www.freetogame.com/g/13/Guil-Wars-2-2.jpg",
+      "https://www.freetogame.com/g/13/Guil-Wars-2-3.jpg",
+      "https://www.freetogame.com/g/13/Guil-Wars-2-4.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows® XP Service Pack 3 or better",
+      "processor": "Intel® Core 2 Duo 2.0 GHz, Core i3 OR AMD Athlon 64 X2, or better",
+      "memory": "2 GB RAM",
+      "graphics": "NVIDIA® GeForce® 7800, ATI X1800, Intel HD 3000, or better (256 MB of video RAM and shader model 3.0 or better)",
+      "storage": "35 GB available HDD space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 350,
     "title": "Goodgame Empire",
     "thumbnail": "https://www.freetogame.com/g/350/thumbnail.jpg",
     "short_description": "A free to play medieval strategy browser game. Build you own castle and create a powerful army!",
-    "description": "A free to play medieval strategy browser game. Build you own castle and create a powerful army!",
+    "description": "Raise your kingdom from nothing in Goodgame Empire, a free-to-play browser based strategy MMO from Goodgame! In Goodgame Empire, you will gather resources and build your thriving kingdom into a major power on the in-game world map. With over 60 buildings to choose from within the game, Goodgame Empire allows you to make a kingdom based on your personal preferences. Even your mighty castle can be personalized to reflect your tastes and desires. And with weekly updates bringing brand new content, there’s no shortage of new styles to try. But kingdom is complete without an army? In Goodgame Empire, players will have access to over 50 unique military units that they can recruit and customize to take part in battles across four kingdoms in a unique and engaging battle system. But you are not the only king in Goodgame Empire. There are over 70 million players worldwide and it is up to you to decide whether to forge alliances with them or wage war upon to them. There is much to do in order to ensure your kingdom thrives in Goodgame Empire, but it all starts with you and where you build your kingdom.",
     "game_url": "https://www.freetogame.com/open/goodgame-empire",
     "genre": "Strategy",
     "platform": "Web Browser",
@@ -918,9 +1055,13 @@
     "developer": "Goodgame Studios",
     "release_date": "2011-08-14",
     "freetogame_profile_url": "https://www.freetogame.com/goodgame-empire",
-    "screenshots": [],
+    "screenshots": [
+      "https://www.freetogame.com/g/350/Goodgame-Empire-gameplay-screenshots-1.jpg",
+      "https://www.freetogame.com/g/350/Goodgame-Empire-gameplay-screenshots-2.jpg",
+      "https://www.freetogame.com/g/350/Goodgame-Empire-gameplay-screenshots-3.jpg"
+    ],
     "minimum_system_requirements": null,
-    "detail_enriched": false
+    "detail_enriched": true
   },
   {
     "id": 433,
@@ -944,7 +1085,7 @@
     "title": "Tibia",
     "thumbnail": "https://www.freetogame.com/g/339/thumbnail.jpg",
     "short_description": "A old-school free-to-play massively multiplayer online role-playing game.",
-    "description": "A old-school free-to-play massively multiplayer online role-playing game.",
+    "description": "Tibia is a old-school free-to-play massively multiplayer online role-playing game that was released in January 1997. Sporting 2D graphics, Tibia has low system requirements making it easy for anyone with a computer to play, regardless of how outdated their PC is. Set in a medieval world, players can choose one of four classes or “vocations”: Knight, Paladin, Sorcerer, or Druid. In addition, each vocation has access to two types of magic: Instant Magic, which takes mana to use, or Rune Magic, which consumes a rune. Typical of most MMOs, Tibia features a variety of servers that focus on either PVP or PVE, where players can avoid combat against other players by adjusting a setting. CipSoft, the company behind Tibia, created a feature to help new players acclimate to the game through the use of Tutors. Tutors are players within Tibia who have displayed a willingness to help and are given the responsibility of monitoring the help chat channels to assist other players. CipSoft also works hard to make sure every vocation is balanced and releases new content every six months to expand the world. This adds more features to its already expansive list of Raids, Events, Guids, Unlimited Character Development and quests. On top of that, players are able to upgrade to a premium account which increases the features available. Premium members get access to premium-only zones, fully fleshed-out with their own quests. They also get access to a fast-travel system, an arena, new spells, extra stamina (to keep fighting longer), a loyalty system (which rewards you the longer you hold a premium account), reduced wait times to log-in on a full server, a market to sell loot, among other features. For a game that has been around for nearly twenty years, Tibia has it all and has stood the test of time.",
     "game_url": "https://www.freetogame.com/open/tibia",
     "genre": "MMORPG",
     "platform": "PC (Windows)",
@@ -952,16 +1093,26 @@
     "developer": "CipSoft",
     "release_date": "1997-01-07",
     "freetogame_profile_url": "https://www.freetogame.com/tibia",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/339/Tibia-Gameplay-1.jpg",
+      "https://www.freetogame.com/g/339/Tibia-Gameplay-2.jpg",
+      "https://www.freetogame.com/g/339/Tibia-Gameplay-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows XP or newer. Linux Compatible",
+      "processor": "Any 500 MHz CPU or better",
+      "memory": "128 MB",
+      "graphics": "Any GPU that supports at least DirectX 5.0",
+      "storage": "100 MB"
+    },
+    "detail_enriched": true
   },
   {
     "id": 636,
     "title": "Arknights: Endfield",
     "thumbnail": "https://www.freetogame.com/g/636/thumbnail.jpg",
     "short_description": "A free-to-play RTS RPG gacha game.",
-    "description": "A free-to-play RTS RPG gacha game.",
+    "description": "Arknights: Endfield is a free-to-play RTS RPG with gacha elements. The game features an anime style and is set in the Arknights universe. Players take on the role of a character known as the “Endminstrator” of Endfield Industries, an organization tasked with defending humanity and expanding their presence on the mostly-untamed planet of Talos-II. Endministrators achieve their goals by leading teams of operators made up of powerful individuals. These operators are obtained via the game’s gacha system. In addition to the usual combat seen in gacha RPGs, Arknights: Endfield also features a factory management system that players will use to expand their reach on Talos-II, helping tame the wilds outside of the established Civilization band. Players also use elements of factory construction to solve puzzles and explore the game’s world.",
     "game_url": "https://www.freetogame.com/open/arknights-endfield",
     "genre": "Strategy",
     "platform": "PC (Windows)",
@@ -969,16 +1120,26 @@
     "developer": "Hypergryph",
     "release_date": "2026-01-21",
     "freetogame_profile_url": "https://www.freetogame.com/arknights-endfield",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/636/arknights-endfield-1.jpg",
+      "https://www.freetogame.com/g/636/arknights-endfield-2.jpg",
+      "https://www.freetogame.com/g/636/arknights-endfield-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 64-bit",
+      "processor": "Intel Core i5-9400F or equivalent ",
+      "memory": "16GB",
+      "graphics": "NVIDIA GeForce GTX 1060 or equivalent",
+      "storage": "50GB free space or higher. (Requires an additional 40GB of free storage for unpacking)"
+    },
+    "detail_enriched": true
   },
   {
     "id": 629,
     "title": "Wuthering Waves",
     "thumbnail": "https://www.freetogame.com/g/629/thumbnail.jpg",
     "short_description": "A free-to-play action RPG with gacha elements.",
-    "description": "A free-to-play action RPG with gacha elements.",
+    "description": "Set in the post-apocalyptic world of Solaris-3, Wuthering Waves is an open-world action RPG with gacha elements developed and published by Kuro Games. Players take on the role of Rover, a character returning to a world recovering from a disaster known as the Lament. Despite obviously being part of this world, Rover has no memory of their past. But they do have an unusual ability, and some people seem to have some idea of who they are. Along the way, Rover meets different Resonators, individuals with varying powers who help them on their journey. These same Resonators are acquired through the game’s gacha system along with their weapons.</p> <p>The game offers a rotating action-combat system with players swapping between three different Resonators in teams that they’ve built. Players will explore the world of Solaris, fighting monsters, solving puzzles, and completing quests and trials, among other things. The game is updated on an approximately six-week schedule. So there’s almost always something to do.",
     "game_url": "https://www.freetogame.com/open/wuthering-waves",
     "genre": "RPG",
     "platform": "PC (Windows)",
@@ -986,16 +1147,26 @@
     "developer": "Kuro Games",
     "release_date": "2024-05-22",
     "freetogame_profile_url": "https://www.freetogame.com/wuthering-waves",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/629/wuthering-waves-1.jpg",
+      "https://www.freetogame.com/g/629/wuthering-waves-2.jpg",
+      "https://www.freetogame.com/g/629/wuthering-waves-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows10 64-bit",
+      "processor": "Intel Core i5 (9th Gen) / Ryzen 2700",
+      "memory": "16 GB RAM",
+      "graphics": "NVIDIA GeForce GTX 1060/AMD Radeon",
+      "storage": "60 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 556,
     "title": "Naraka: Bladepoint",
     "thumbnail": "https://www.freetogame.com/g/556/thumbnail.jpg",
     "short_description": "A free-to-play melee focused battle royale.",
-    "description": "A free-to-play melee focused battle royale.",
+    "description": "Naraka Bladepoint is a free-to-play battle royale game developed by 24 Entertainment. The game differs from other battle royale games in that it features dynamic melee-focused combat in which players will need to execute combos and parry attacks. Players are able to traverse the map in unique ways that include wall running, swooping down from above, or zipping around using a grappling hook. The game features 16 playable characters. It also boasts a selection of 17 weapons, both ranged and melee. Players can play solo or in trios and compete in matches with up to 59 other players. As with other battle royales, Naraka: Bladepoint features a shrinking map that will force players together before the end. While trying to eliminate their enemies and avoid death, players will need to complete different objectives, including taking down a specific enemy, or some other task.",
     "game_url": "https://www.freetogame.com/open/naraka-bladepoint",
     "genre": "Battle Royale",
     "platform": "PC (Windows)",
@@ -1003,16 +1174,26 @@
     "developer": "NetEase",
     "release_date": "2023-07-13",
     "freetogame_profile_url": "https://www.freetogame.com/naraka-bladepoint",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/556/naraka-bladepoint-1.jpg",
+      "https://www.freetogame.com/g/556/naraka-bladepoint-2.jpg",
+      "https://www.freetogame.com/g/556/naraka-bladepoint-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 7 64-bit or newer",
+      "processor": "Intel i5 4th generation or AMD FX 6300 or equivalent",
+      "memory": "8 GB RAM",
+      "graphics": "NVIDIA GeForce GTX 750TI or equivalent",
+      "storage": "35 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 605,
     "title": "Honkai: Star Rail",
     "thumbnail": "https://www.freetogame.com/g/605/thumbnail.jpg",
     "short_description": "A free-to-play sci-fantasy game from HoYoVerse",
-    "description": "A free-to-play sci-fantasy game from HoYoVerse",
+    "description": "Join the ranks of the Nameless and step aboard the Astral Express to follow the path the Aeon Akivili once tread. HoYoVerse’s Honkai: Star Rail begins on a space station where the main character, known as the Trailblazer, is woken during an invasion. Missing they’re memory, the Trailblazer is invited to join the crew of the Astral Express, where they may search for answers as they traverse different worlds. Each world is associated with a different god-like entity, or Aeon, and as the Trailblazer visits each world, they acquire new abilities related to that Aeon. This typically aids them in dealing with disasters caused by objects called “Stellarons”, also known as the Cancer of All Worlds. The Trailblazer carries one of these Stellarons inside themselves, and as they travel, they endeavor to learn more about it and solve the mystery of their missing past. As Honkai: Star Rail is a gacha game, players can roll on many of the characters they meet throughout their travels. As with Star Rail’s sister game Genshin Impact, these characters boast elemental abilities of varying types, each related to one of the game’s Aeons. Weapons and other power-up items are rolled on as well. Honkai: Star Rail’s gameplay includes repeatable fights required to obtain leveling materials as well as mini-games and regular events.",
     "game_url": "https://www.freetogame.com/open/honkai-star-rail",
     "genre": "RPG",
     "platform": "PC (Windows)",
@@ -1020,16 +1201,26 @@
     "developer": "HoYoVerse",
     "release_date": "2023-04-26",
     "freetogame_profile_url": "https://www.freetogame.com/honkai-star-rail",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/605/honkai-star-rail-1.jpg",
+      "https://www.freetogame.com/g/605/honkai-star-rail-2.jpg",
+      "https://www.freetogame.com/g/605/honkai-star-rail-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 7 65-Bit",
+      "processor": "Intel Core i3",
+      "memory": "6 GB",
+      "graphics": "Nvidia GeForce GTX 650 or better",
+      "storage": "53 GB"
+    },
+    "detail_enriched": true
   },
   {
     "id": 653,
     "title": "SPAM",
     "thumbnail": "https://www.freetogame.com/g/653/thumbnail.jpg",
     "short_description": "A free-to-play turn-based competitive card game.",
-    "description": "A free-to-play turn-based competitive card game.",
+    "description": "SPAM is a free-to-play turn-based card collecting game developed and published by Ticroco Enterprise. During gameplay, players build decks using cards of varying rarities with different talents and hidden synergies to compete against other players. As players progress and collect more cards, they gain access to more combat combinations. During a match, players will be able to upgrade their cards using the Tox Shop to create more combos. And, as they progress their decks will become even more specialized. SPAM features a ranked mode with a competitive ladder. It also offers the option to challenge friends to duels.",
     "game_url": "https://www.freetogame.com/open/spam",
     "genre": "Card",
     "platform": "PC (Windows)",
@@ -1037,16 +1228,26 @@
     "developer": "Ticroco Enterprise",
     "release_date": "2026-10-07",
     "freetogame_profile_url": "https://www.freetogame.com/spam",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/653/spam-1.jpg",
+      "https://www.freetogame.com/g/653/spam-2.jpg",
+      "https://www.freetogame.com/g/653/spam-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 64-bit (21H1 or later)",
+      "processor": "Dual core 2 GHz, 64-bit",
+      "memory": "4 GB RAM",
+      "graphics": "DirectX 11 compatible, 2 GB VRAM",
+      "storage": "4 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 654,
     "title": "Vampir",
     "thumbnail": "https://www.freetogame.com/g/654/thumbnail.jpg",
     "short_description": "A mature vampire-themed MMORPG.",
-    "description": "A mature vampire-themed MMORPG.",
+    "description": "Netmarble’s free-to-play MMORPG, Vampir, invites players to live in a dark world of vampires, where the immortal fight each other for control. Take on the roles individuals capable of using blood or the power of darkness in combat in a war between factions where the winners take control. Choose to play as one of five classes: Grim Reaper, Carnage, Viper, Bloodstained, or Akasha. Use your own flesh and blood to create weapons as the vampire knight Bloodstained. Use guns powered by blessed blood as the Carnage class. Turn the power of darkness into curses as the Viper. Carve out souls as the Grim Reaper. Or, turn your own body into a weapon as the Akasha. For those with less violent tendencies, the game also features a robust economy system with resource farming and crafting. Vampir is rated Mature, for players over 17.",
     "game_url": "https://www.freetogame.com/open/vampir",
     "genre": "MMORPG",
     "platform": "PC (Windows)",
@@ -1054,16 +1255,26 @@
     "developer": "Netmarble Corp",
     "release_date": "2026-10-27",
     "freetogame_profile_url": "https://www.freetogame.com/vampir",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/654/vampir-1.jpg",
+      "https://www.freetogame.com/g/654/vampir-2.jpg",
+      "https://www.freetogame.com/g/654/vampir-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows10",
+      "processor": "Intel i5 (3.0 GHz)",
+      "memory": "16GB RAM",
+      "graphics": "NVIDIA GeForce GTX 1060",
+      "storage": "45 GB"
+    },
+    "detail_enriched": true
   },
   {
     "id": 655,
     "title": "Steel Aces",
     "thumbnail": "https://www.freetogame.com/g/655/thumbnail.jpg",
     "short_description": "A free-to-play tank MMO from developer and publisher Armative Studios.",
-    "description": "A free-to-play tank MMO from developer and publisher Armative Studios.",
+    "description": "Developer and Publisher Armative Studios’ free-to-play tank MMO Steel Aces takes a different approach from other games. Rather than progress being dependent on spending, this game focuses on the players’ skill. Featuring tanks from various eras, ranging from World War I to modern-times, Steel Aces allows players to pilot hundred of vehicles based on real-world ones from all over the world. Steel Aces focuses solely on tanks. The game offers no player-controlled artillery or aerial gameplay. This means players will need to be very aware of their surroundings since they don’t know when they’ll run into another tank ready to take them out. Rather than simply trying to deplete a health bar, players will have to learn how to take advantage of their opponents’ weak spots. This means taking the time to develop knowledge and skills in order to climb the ranks in the game. As for monetization, Steel Aces features cosmetics and collections. Players can also purchase items to help accelerate progression.",
     "game_url": "https://www.freetogame.com/open/steel-aces",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -1071,16 +1282,26 @@
     "developer": "Armative Studios",
     "release_date": "2026-10-30",
     "freetogame_profile_url": "https://www.freetogame.com/steel-aces",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/655/steel-aces-1.jpg",
+      "https://www.freetogame.com/g/655/steel-aces-2.jpg",
+      "https://www.freetogame.com/g/655/steel-aces-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10",
+      "processor": "Intel Core i7-6700K or equivalent",
+      "memory": "8 GB RAM",
+      "graphics": "GTX 1050 Ti or AMD Radeon RX 570",
+      "storage": "25 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 650,
     "title": "Tyr",
     "thumbnail": "https://www.freetogame.com/g/650/thumbnail.jpg",
     "short_description": "A free-to-play tank shooter with customizable skill trees.",
-    "description": "A free-to-play tank shooter with customizable skill trees.",
+    "description": "Stoke Games’ free-to-play tank shooter Tyr features a full roster of customizable armored vehicles and pilots. Each vehicle has its own tech tree and unique abilities, allowing players to modify it to suit their style. This includes the possibility of changing the vehicle’s main tech. An important gameplay mechanic in Tyr revolves around vision. Being able to spot other players depends on them either being in range or making enough noise to be detected. Players will need to be tactical about deciding when and how to move, since they could be the ones being spotted. The game is completely free-to-play, with no gacha or pay-to-win. Better tanks and other game-affecting items re not available in the shop.",
     "game_url": "https://www.freetogame.com/open/tyr",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -1088,16 +1309,26 @@
     "developer": "Stoke Games",
     "release_date": "2026-09-02",
     "freetogame_profile_url": "https://www.freetogame.com/tyr",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/650/tyr-1.jpg",
+      "https://www.freetogame.com/g/650/tyr-2.jpg",
+      "https://www.freetogame.com/g/650/tyr-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10/11 (64-bit)",
+      "processor": "Intel® Core™ i7-8700K or AMD Ryzen™ 5 5600X",
+      "memory": "8 GB RAM",
+      "graphics": "NVIDIA GeForce® GTX 1070 or Radeon™ RX 580",
+      "storage": "4 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 651,
     "title": "Aniimo",
     "thumbnail": "https://www.freetogame.com/g/651/thumbnail.jpg",
     "short_description": "A free-to-play open-world creature taming game.",
-    "description": "A free-to-play open-world creature taming game.",
+    "description": "Explore the continent of Idyll, uncover secrets, and befriend the cutest and fluffiest creatures who will aid you in your journey. In Pawprint Studio’s free-to-play open-world creature collecting game, players will take on the role of Pathfinders, exploring the continent with the aide of their Aniimo friends. Explore different biomes, each filled with their own unique Aniimo that can be tamed and nurtured, aiding players with everything from combat to puzzle solving. In Aniimo, players form a connection with the creatures by “Twining” with them, allowing them to command the creature in combat and also take on their form for combat and exploration purposes. As they explore and level, the player’s will be able to level and evolve the Aniimo, adding even more powerful creatures to their roster. Each Aniimo features unique abilities, such as the ability to fly, swim, or set things on fire, that players can use to traverse the world and uncover its secrets. Aniimo offers players an expansive solo experience, but they don’t have to play alone. In addition to running into players in the open world, players can also take part in the “Egg Heist” PvPvE mode, joining a 3-player team to search the Lost Isles. On the social end, players will also be able to own their own RV and park it at a campsite where they can hang out with other players. Returning to the Homeland with the RV allows players to plant crops and create their own space. As you’d expect from a creature collecting game, Aniimo also allows players to test their team in duels.",
     "game_url": "https://www.freetogame.com/open/aniimo",
     "genre": "RPG",
     "platform": "PC (Windows)",
@@ -1105,16 +1336,26 @@
     "developer": "Pawprint Studio",
     "release_date": "2026-09-15",
     "freetogame_profile_url": "https://www.freetogame.com/aniimo",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/651/aniimo-1.jpg",
+      "https://www.freetogame.com/g/651/aniimo-2.jpg",
+      "https://www.freetogame.com/g/651/aniimo-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10",
+      "processor": "Intel Core i7-4770 / AMD Ryzen 7 2700",
+      "memory": "8 GB RAM",
+      "graphics": "NVIDIA GeForce GTX 970 / AMD Radeon",
+      "storage": "40 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 649,
     "title": "Soul's Remnant",
     "thumbnail": "https://www.freetogame.com/g/649/thumbnail.jpg",
     "short_description": "An indie 2D Side Scroller MMORPG.",
-    "description": "An indie 2D Side Scroller MMORPG.",
+    "description": "An indie game that spent a decade in development, Chaomoon’s Soul’s Remnant is a 2D platformer MMORPG featuring a classless skill system that allows players to build their characters from a library of more than 72 combat and life skills. The game features pretty much everything players expect from an MMORPG, including a party system, guilds, and friends lists. New players will find a dedicated community that grew over the ten years of development already built in. The game offers more than 200 maps for players to explore and plenty of quests to complete, monsters and bosses to fight, and more to keep them busy. This includes a crafting and gathering system with fishing, mining, and herbalism. Gear is craftable, and players have plenty to choose from, including hundreds of weapons.",
     "game_url": "https://www.freetogame.com/open/souls-remnant",
     "genre": "MMORPG",
     "platform": "PC (Windows)",
@@ -1122,9 +1363,19 @@
     "developer": "Chaomoon",
     "release_date": "2026-08-13",
     "freetogame_profile_url": "https://www.freetogame.com/souls-remnant",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/649/souls-remnant-1.jpg",
+      "https://www.freetogame.com/g/649/souls-remnant-2.jpg",
+      "https://www.freetogame.com/g/649/souls-remnant-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 7+",
+      "processor": "Not specified",
+      "memory": "2 GB RAM",
+      "graphics": "\"Something within the last decade probably.\"",
+      "storage": "400 MB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 646,
