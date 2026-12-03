@@ -2045,7 +2045,7 @@
     "title": "Odin: Valhalla Rising",
     "thumbnail": "https://www.freetogame.com/g/608/thumbnail.jpg",
     "short_description": "An open-world MMORPG based on Norse mythology.",
-    "description": "An open-world MMORPG based on Norse mythology.",
+    "description": "Explore the world of the Norse gods in Kakao Games’ free-to-play, open-world MMORPG Odin: Valhalla Rising. Available on PC and mobile devices, the game allows players to explore locations like Midgard and Jotunheim. Players can take on one of four roles: Warrior, Sorceress, Priest, and Rogue. The game offers players PvP and PvE content. Those looking to do PvE can take on group dungeons and raid bosses, while those wanting something more competitive have the option of the 30v30 Battle of Valhalla, and large-scale co-op battles, which the developer notes are not easily achieved in mobile MMORPGs, making it a unique offering for players. The developers have designed the game to encourage players to work together as they explore the game’s world, which also offers activities like hunting and crafting.",
     "game_url": "https://www.freetogame.com/open/odin-valhalla-rising",
     "genre": "MMORPG",
     "platform": "PC (Windows)",
@@ -2053,16 +2053,26 @@
     "developer": "Lionheart Studios",
     "release_date": "2025-04-29",
     "freetogame_profile_url": "https://www.freetogame.com/odin-valhalla-rising",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/608/odin-valhalla-rising-1.jpg",
+      "https://www.freetogame.com/g/608/odin-valhalla-rising-2.jpg",
+      "https://www.freetogame.com/g/608/odin-valhalla-rising-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 (64 bit)",
+      "processor": "Higher than Intel i5 3.0GHz",
+      "memory": "Higher than 8GB",
+      "graphics": "Higher than NVIDIA GeForce GTX9xx Series",
+      "storage": "More than 20GB (NTFS Type)"
+    },
+    "detail_enriched": true
   },
   {
     "id": 603,
     "title": "War Robots: Frontiers",
     "thumbnail": "https://www.freetogame.com/g/603/thumbnail.jpg",
     "short_description": "A multiplayer mech game set in a planetary system light years from Earth.",
-    "description": "A multiplayer mech game set in a planetary system light years from Earth.",
+    "description": "My.games’ multiplayer mech shooter War Robots: Frontiers offers players the ability to build the perfect mech and take it into combat. The game offers a variety of modes. Of course, there’s Team Deathmatch and Last Robot Standing – both of which do what they say on the tin. Players can also test their skills taking and keeping control points in War Rush. And, for the truly competitive, players have the option of working their way up through the ranks in Leagues. The game offers a customizable experience, allowing players to build the perfect mech. The machines can be customized down to pilots, weapons, abilities, and looks. Those who go want to do the most damage can make use of power-ups known as Titans. These are uniquely armed and can do quite a bit of damage. War Robots: Frontiers takes place on the worlds of a planetary system known as Wild Ten. Maps include a freezing planetoid, mines, secret research bases, and more.",
     "game_url": "https://www.freetogame.com/open/war-robots-frontiers",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -2070,16 +2080,26 @@
     "developer": "My.games",
     "release_date": "2025-03-04",
     "freetogame_profile_url": "https://www.freetogame.com/war-robots-frontiers",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/603/war-robots-frontiers-1.jpg",
+      "https://www.freetogame.com/g/603/war-robots-frontiers-2.jpg",
+      "https://www.freetogame.com/g/603/war-robots-frontiers-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 64-bit",
+      "processor": "Intel Core i5-3470 @ 3.20GHz",
+      "memory": "8 GB RAM",
+      "graphics": "NVIDIA GeForce GTX 660 3GB VRAM",
+      "storage": "10 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 604,
     "title": "FragPunk",
     "thumbnail": "https://www.freetogame.com/g/604/thumbnail.jpg",
     "short_description": "A free-to-play 5v5 hero shooter that uses cards to modify matches.",
-    "description": "A free-to-play 5v5 hero shooter that uses cards to modify matches.",
+    "description": "A free-to-play 5v5 hero shooter, FragPunk uses items known as Shard Cards to modify the rules of matches. Players collect more than 100 different cards, which can be activated in different combinations, changing things up each round. These cards can have personal effects such as increasing jump height, altering ammunition, or having a broader impact, altering things for your or the enemy team. Some may even be used to resurrect. To come out on top in FragPunk, players will need to be quick. Each round is only about two-and-a-half minutes. With 12 heroes to choose from, 17 customizable weapons, and a selection of cards, players have plenty of ways to find a playstyle that allows them to take down their enemies quickly. Play across a collection of vibrant maps featuring a blend of realistic and stylized textures. Each map boasts its own vibe, with visuals made up of collages and graffiti. The game’s visual style is designed to be sharp and dynamic, offering players exciting environments in which to play.",
     "game_url": "https://www.freetogame.com/open/fragpunk",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -2087,16 +2107,26 @@
     "developer": "Bad Guitar Studio",
     "release_date": "2025-03-06",
     "freetogame_profile_url": "https://www.freetogame.com/fragpunk",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/604/fragpunk-1.jpg",
+      "https://www.freetogame.com/g/604/fragpunk-2.jpg",
+      "https://www.freetogame.com/g/604/fragpunk-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 64-bit or newer",
+      "processor": "Intel i7 8th or AMD Zen2",
+      "memory": "16 GB RAM",
+      "graphics": "NVIDIA GeForce GTX 1060 / Intel ARC A380",
+      "storage": "35 GB available space (SSD required)"
+    },
+    "detail_enriched": true
   },
   {
     "id": 601,
     "title": "Delta Force",
     "thumbnail": "https://www.freetogame.com/g/601/thumbnail.jpg",
     "short_description": "A free-to-play team-based tactical shooter.",
-    "description": "A free-to-play team-based tactical shooter.",
+    "description": "The Delta Force series returns as a free-to-play modern tactical shooter from Team Jade. The game features different play modes, including one based on the 2002 movie Black Hawk Down. The other modes consist of a 32v32 PvP mode named Warfare and an Operations mode that sends players behind enemy lines. The Black Hawk Down mode is a recreation of the mode from Delta Force: Black Hawk Down. It retells events from Mogadishu in Unreal Engine 5 and features non-stop action and drama. Warfare offers players 32v32 player PvP across five different maps. The mode includes dozens of weapons, and various gameplay modes, and is updated regularly. Gameplay takes place on land and via land and sea, and players can take on a variety of roles. In Operations, players team up in 3-person squads to take on AI-controlled mercenari9es, bosses, and other players. The game offers players a highly customizable armory, allowing the modification of weapons as well as vehicles.",
     "game_url": "https://www.freetogame.com/open/delta-force",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -2104,16 +2134,26 @@
     "developer": "Team Jade",
     "release_date": "2024-12-04",
     "freetogame_profile_url": "https://www.freetogame.com/delta-force",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/601/delta-force-1.jpg",
+      "https://www.freetogame.com/g/601/delta-force-2.jpg",
+      "https://www.freetogame.com/g/601/delta-force-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 64 bit",
+      "processor": "Intel Core i3-4150 / AMD FX-6300",
+      "memory": "8 GB RAM",
+      "graphics": "Nvidia Geforce GTX 660 / AMD HD 7870 / Intel Arc A380",
+      "storage": "60 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 597,
     "title": "Strinova",
     "thumbnail": "https://www.freetogame.com/g/597/thumbnail.jpg",
     "short_description": "A third-person tactical shooter that features the unique mechanic of allowing players to switch between three-dimensional and two-dimensional forms.",
-    "description": "A third-person tactical shooter that features the unique mechanic of allowing players to switch between three-dimensional and two-dimensional forms.",
+    "description": "Developed and published by iDreamSky, Strinova is a third-person tactical shooter that features the unique mechanic of allowing players to switch between three-dimensional and two-dimensional forms. This mechanic makes for interesting gameplay by allowing players to move through spaces they otherwise would not be able to – like paper sliding between cracks. The game makes use of this mechanic with multilayered maps featuring a variety of game modes, including Demolition and Team Deathmatch. As for appearance, the developers smartly used an anime style, meaning characters look good in two or three dimensions. So players don’t have to worry about their character looking weird while sliding between gaps in walls.",
     "game_url": "https://www.freetogame.com/open/strinova",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -2121,16 +2161,26 @@
     "developer": "iDreamSky",
     "release_date": "2024-11-21",
     "freetogame_profile_url": "https://www.freetogame.com/strinova",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/597/strinova-1.jpg",
+      "https://www.freetogame.com/g/597/strinova-2.jpg",
+      "https://www.freetogame.com/g/597/strinova-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 7/8/10/11 64bit",
+      "processor": "Intel Core i3-4170",
+      "memory": "4 GB RAM",
+      "graphics": "Nvidia GeForce GT 730, AMD R7 240",
+      "storage": "25 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 598,
     "title": "SUPERVIVE",
     "thumbnail": "https://www.freetogame.com/g/598/thumbnail.jpg",
     "short_description": "Combine MOBAs, battle royales, and hero shooters into one fast paced game hand you have SUPERVIVE.",
-    "description": "Combine MOBAs, battle royales, and hero shooters into one fast paced game hand you have SUPERVIVE.",
+    "description": "Theorycraft Games’ SUPERVIVE takes MOBAs, battle royales, and hero shooters and combines them all into one fast-paced experience. The game is built as an open-ended sandbox where players will not only shoot at each other, but jump, glide, bounce, punch, and more. It offers several game modes for teams of varying sizes, including a “squads” battle royale with four players on each team, a duos battle royale, a 4v4 arena, and even some special event modes. As for playable characters, SUPERVIVE offers more than sixteen to choose from. Among these is a mecha-suited pirate hunter, a flamethrower-armed fox, and a lightning-powered anarchist. SUPERVIVE is free-to-play and promises to add more content on a very regular basis. In fact, the Steam page states that the list of features will grow “every week”. So there will be plenty for players to keep players coming back time and again.",
     "game_url": "https://www.freetogame.com/open/supervive",
     "genre": "MOBA",
     "platform": "PC (Windows)",
@@ -2138,16 +2188,26 @@
     "developer": "Theorycraft Games",
     "release_date": "2024-11-20",
     "freetogame_profile_url": "https://www.freetogame.com/supervive",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/598/supervive-1.jpg",
+      "https://www.freetogame.com/g/598/supervive-2.jpg",
+      "https://www.freetogame.com/g/598/supervive-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 64-bit build 1909.1350 or newer",
+      "processor": "Intel i5-4440 (3.1GHz) - AMD Ryzen 3 3100 (3.6GHz) - 4 physical cores",
+      "memory": "8 GB RAM",
+      "graphics": "GeForce GTX 980ti or equivalent",
+      "storage": "8 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 590,
     "title": "Throne And Liberty",
     "thumbnail": "https://www.freetogame.com/g/590/thumbnail.jpg",
     "short_description": "A free-to-play multi-platorm MMORPG from NCSoft and Amazon Games.",
-    "description": "A free-to-play multi-platorm MMORPG from NCSoft and Amazon Games.",
+    "description": "Throne and Liberty is a free-to-play multi-platform MMORPG from NCSoft and Amazon Games. The open-world game features large-scale PvPvE in which players can explore everything from sprawling plains to mountain peaks. To survive, players will need to be able to adapt and make decisions based on weather, time of day, and – of course – what other players are doing. The ultimate goal is to claim the throne by defeating Kazar. To do this, players will need to make use of the ability to transform and take the battle to not just the land, but also the sea and air. The game features cross-play bringing together players on PC, Xbox Series X}S, and PlayStation 5. Players on the PS5 can choose to disable cross-play. It’s also worth noting that cross-progression is not supported.",
     "game_url": "https://www.freetogame.com/open/throne-and-liberty",
     "genre": "MMORPG",
     "platform": "PC (Windows)",
@@ -2155,16 +2215,26 @@
     "developer": "NCSoft",
     "release_date": "2024-10-01",
     "freetogame_profile_url": "https://www.freetogame.com/throne-and-liberty",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/590/throne-and-liberty-1.jpg",
+      "https://www.freetogame.com/g/590/throne-and-liberty-2.jpg",
+      "https://www.freetogame.com/g/590/throne-and-liberty-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10（64-bit)",
+      "processor": "Intel Core i5-6500",
+      "memory": "8 GB RAM",
+      "graphics": "NVIDIA Geforce GTX960",
+      "storage": "63 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 592,
     "title": "Starborne: Frontiers",
     "thumbnail": "https://www.freetogame.com/g/592/thumbnail.jpg",
     "short_description": "A tactical autobattler set 400 years in the future.",
-    "description": "A tactical autobattler set 400 years in the future.",
+    "description": "Set 400 years from now, in a future where the Earth is dead, tactical autobattler Starborne Frontiers puts players in command of one of ten warring factions trying to carry out its agenda. The new home of mankind, the Frontier, is being consumed by the Abyss. In addition to carrying out their faction’s goals, players must uncover the secrets of that Aybss and stop it from destroying everything. Starborne Frontiers features four game modes: PvE Content, PvP Arena, The Vault, and the Abyss. The Vault requires players to join an alliance in order to raid it for resources. The Abyss is an exploration mode filled with secrets. The game features more than 100 ships that can be customized with weapons, shields, and software. Players will want to think strategically when equipping these items in order to defeat their enemies.",
     "game_url": "https://www.freetogame.com/open/starborne-frontiers",
     "genre": "Strategy",
     "platform": "PC (Windows)",
@@ -2172,16 +2242,26 @@
     "developer": "Solid Clouds hf.",
     "release_date": "2024-10-14",
     "freetogame_profile_url": "https://www.freetogame.com/starborne-frontiers",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/592/starborne-1.jpg",
+      "https://www.freetogame.com/g/592/starborne-2.jpg",
+      "https://www.freetogame.com/g/592/starborne-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 and later (64-bit only)",
+      "processor": "Intel Core i3 / AMD Athlon",
+      "memory": " 3 GB RAM",
+      "graphics": "Intel / AMD Radeon / Nvidia GeForce",
+      "storage": "5 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 593,
     "title": "Return Alive",
     "thumbnail": "https://www.freetogame.com/g/593/thumbnail.jpg",
     "short_description": "A free-to-play top-down tactical shooter.",
-    "description": "A free-to-play top-down tactical shooter.",
+    "description": "A free-to-play, top-down tactical shooter game, Return Alive casts players in the role of a survivor in an apocalyptic world where they must fight for resources, technology, and energy in the wilderness. The game offers players a variety of modes including battlegrounds and matches among others. In each mode, players will collect weapons and items, enhancing stats as they go along. They’ll also collect a Battlesuit that changes their appearance in addition to improving their stats. Return Alive allows players to select their own skill effects as they progress. This, combined with equipment options allows players to customize their playstyle. The game’s matchmaking is designed so that players should expect to be paired with opponents equal to or slightly higher than their own skill level.",
     "game_url": "https://www.freetogame.com/open/return-alive",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -2189,16 +2269,26 @@
     "developer": "KOG",
     "release_date": "2024-10-23",
     "freetogame_profile_url": "https://www.freetogame.com/return-alive",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/593/return-alive-1.jpg",
+      "https://www.freetogame.com/g/593/return-alive-2.jpg",
+      "https://www.freetogame.com/g/593/return-alive-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 (64Bit)",
+      "processor": "Intel Core i5-4430 / AMD FX-6300",
+      "memory": "8 GB RAM",
+      "graphics": "NVIDIA GeForce GTX 960 2GB / AMD Radeon R7 370 2GB",
+      "storage": "30 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 587,
     "title": "Spectre Divide",
     "thumbnail": "https://www.freetogame.com/g/587/thumbnail.jpg",
     "short_description": "A 3v3 tactical shooter developed and published by Mountaintop Studios in partnership with former pro gamer shroud,",
-    "description": "A 3v3 tactical shooter developed and published by Mountaintop Studios in partnership with former pro gamer shroud,",
+    "description": "Spectre Divide is a 3v3 tactical shooter developed and published by Mountaintop Studios in partnership with former pro gamer shroud, The game introduces a “Duality” mechanic that allows players to control two bodies on the map – a main body and a second body called a “Spectre”. The latter can be placed where the player feels they will be most useful. Then they can swap between the two bodies on the fly. This will allow the player to achieve more in the game, covering two sites at once. With shroud’s input, Mountaintop has been able to fine-tune the game and make it ideal for competitive play. The game features “true-to-crosshair accuracy that allows players to shoot on the move. Twenty different weapons can be combined to customize gameplay to the trailer, and eight Sponsor kits offer unique load-outs to appeal to various playstyles. Players can rank up as a team or on their own or take part in casual and custom play. In addition to the normal 3v3 matches, the game also includes a weekly “Crews” mode that pits teams of fifty to sixty players against each other.",
     "game_url": "https://www.freetogame.com/open/spectre-divide",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -2206,16 +2296,26 @@
     "developer": "Mountaintop Studios",
     "release_date": "2024-09-03",
     "freetogame_profile_url": "https://www.freetogame.com/spectre-divide",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/587/spectre-divide-1.jpg",
+      "https://www.freetogame.com/g/587/spectre-divide-2.jpg",
+      "https://www.freetogame.com/g/587/spectre-divide-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 Home",
+      "processor": "Intel Core i5 (4th Generation or newer) OR AMD Ryzen 5",
+      "memory": " 8 GB RAM",
+      "graphics": " Nvidia GTX 1080-Ti OR AMD RX 6700-XT",
+      "storage": "20 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 588,
     "title": "Vigor",
     "thumbnail": "https://www.freetogame.com/g/588/thumbnail.jpg",
     "short_description": "A free-to-play looter shooter from the developers of Operation Flashpoint and the Arma series.",
-    "description": "A free-to-play looter shooter from the developers of Operation Flashpoint and the Arma series.",
+    "description": "Vigor is available on PC (via Steam) and consoles. Developed and published by Bohemia Interactive, the game is set in the Outlands – all that’s left of a post-apocalyptic Norway in the early 90s. The game features several modes: Encounters, Shootout, and Elimination. The former is a high-stakes mode where players will need to extract resources to build and upgrade their shelter while avoiding death. Shootout is a deathmatch where players are on their own. Elimination is a 5v5 round-based team fight. In Vigor, players can make their Outlanders uniquely theirs with a variety of cosmetic sets ranging from military to non-military. In addition, shelters are more than just something players throw up quickly during Encounters. Permanent shelters also exist outside the mode. These can be upgraded and are where players will craft, generate currency, and more.",
     "game_url": "https://www.freetogame.com/open/vigor",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -2223,16 +2323,26 @@
     "developer": "Bohemia Interactive",
     "release_date": "2024-09-18",
     "freetogame_profile_url": "https://www.freetogame.com/vigor",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/588/vigor-1.jpg",
+      "https://www.freetogame.com/g/588/vigor-2.jpg",
+      "https://www.freetogame.com/g/588/vigor-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10",
+      "processor": "Intel Core i3-8100 / AMD Ryzen 3 1300X",
+      "memory": "8 GB RAM",
+      "graphics": "NVIDIA GeForce GTX 680 / AMD Radeon R9 280",
+      "storage": "18 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 602,
     "title": "Smite 2",
     "thumbnail": "https://www.freetogame.com/g/602/thumbnail.jpg",
     "short_description": "The free-to-play Unreal Engine 5-powered sequel to the popular third-person MOBA",
-    "description": "The free-to-play Unreal Engine 5-powered sequel to the popular third-person MOBA",
+    "description": "Smite 2 is an updated version of Titan Forge Games' popular MOBA made using Unreal Engine 5. Featuring all your favorite gods from the original Smite, the third-person game combines hero shooter combat with a 5v5 MOBA. The game requires players to be strategic and stealthy. They will also need to work together with teammates to use combo abilities. The game features full cross-play and cross-progression. It offers auto-build and auto-level features to help players get into the game while also offering everything fans of MOBAs enjoy about the game. Players can master map control, tactics, and more as they fight in a variety of modes. The most dedicated will be able to climb their way through the leader boards in Ranked and earn impressive rewards, including cross-gen skins. Like its predecessor, Smite 2 is free-to-play and available on PC via Steam as well as consoles.",
     "game_url": "https://www.freetogame.com/open/smite-2",
     "genre": "MOBA",
     "platform": "PC (Windows)",
@@ -2240,16 +2350,26 @@
     "developer": "Titan Forge Games",
     "release_date": "2024-08-27",
     "freetogame_profile_url": "https://www.freetogame.com/smite-2",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/602/smite-2-1.jpg",
+      "https://www.freetogame.com/g/602/smite-2-2.jpg",
+      "https://www.freetogame.com/g/602/smite-2-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 64-bit",
+      "processor": "Intel Core i5-9400F / AMD Ryzen 3750H",
+      "memory": " 8 GB RAM",
+      "graphics": " NVIDIA GTX 1050 / AMD RX 560 / Intel Arc A380",
+      "storage": "30 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 583,
     "title": "The First Descendant",
     "thumbnail": "https://www.freetogame.com/g/583/thumbnail.jpg",
     "short_description": "A free-to-play third-person co-op looter shooter developed and published by Nexon.",
-    "description": "A free-to-play third-person co-op looter shooter developed and published by Nexon.",
+    "description": "The First Descendant is a free-to-play third-person 4-player co-op looter-shooter developed and published by Nexon. Featuring a variety of characters and equipment, the game is designed with excitement in mind. Each character has unique skill sets. They can also make use of grappling hooks in combat and can combine their skills with unique weapons to create their own battle style. Each character has access to 3 guns, 4 secondary accessories, and a selection of sub-weapons. There are also items used to enhance player characters or their gear. Play scenarios or world missions in order to level. Work together to take on massive bosses. Challenge yourself with increasingly difficult tasks. The First Descendant is available via Xbox, PlayStation, and PC via Steam.",
     "game_url": "https://www.freetogame.com/open/the-first-descendant",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -2257,16 +2377,26 @@
     "developer": "Nexon Games Co., Ltd.",
     "release_date": "2024-07-02",
     "freetogame_profile_url": "https://www.freetogame.com/the-first-descendant",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/583/the-first-descendant-1.jpg",
+      "https://www.freetogame.com/g/583/the-first-descendant-2.jpg",
+      "https://www.freetogame.com/g/583/the-first-descendant-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10",
+      "processor": "Intel i5-3570 / AMD FX-8350",
+      "memory": "8 GB",
+      "graphics": "GeForce GTX 1050Ti or AMD Radeon RX 570",
+      "storage": "50 GB"
+    },
+    "detail_enriched": true
   },
   {
     "id": 584,
     "title": "Once Human",
     "thumbnail": "https://www.freetogame.com/g/584/thumbnail.jpg",
     "short_description": "A post-apocalyptic open-world survival game from Starry Studio.",
-    "description": "A post-apocalyptic open-world survival game from Starry Studio.",
+    "description": "Once Human is a post-apocalyptic open-world survival game from Starry Studio in which all living things are infested by an alien creature known as Stardust. Players take on the role of Meta-Humans, able to explore the world without being contaminated. They can also use Stardust to their advantage. Players will begin their journey in the middle of nowhere. They won’t just have to deal with the living things trying to kill them, but also the land itself. The Stardust has polluted the soil and water and consuming that pollution affects Sanity, causing both it and HP to drop. Still, you gotta eat. The game features a variety of once-human monsters and interdimensional bosses for players to fight. It offers players customization in the form of approximately 100 gun blueprints divided into seven categories. Players can build their own homes, designing them to their specifications. And, of course, as they play, they’ll discover the truth of Stardust.",
     "game_url": "https://www.freetogame.com/open/once-human",
     "genre": "Shooter",
     "platform": "PC (Windows)",
@@ -2274,16 +2404,26 @@
     "developer": "Starry Studio",
     "release_date": "2024-07-09",
     "freetogame_profile_url": "https://www.freetogame.com/once-human",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/584/once-human-1.jpg",
+      "https://www.freetogame.com/g/584/once-human-2.jpg",
+      "https://www.freetogame.com/g/584/once-human-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 64-bit",
+      "processor": "Intedl Core i5-4460",
+      "memory": "8 GB",
+      "graphics": "Nvidia GTX 750ti 4G / AMD Radeon RX550",
+      "storage": "60 GB"
+    },
+    "detail_enriched": true
   },
   {
     "id": 586,
     "title": "Stormgate",
     "thumbnail": "https://www.freetogame.com/g/586/thumbnail.jpg",
     "short_description": "A free-to-play science fantasy real-time strategy game in which humans and robots defend Earth from alien forces.",
-    "description": "A free-to-play science fantasy real-time strategy game in which humans and robots defend Earth from alien forces.",
+    "description": "Stormgate is a free-to-play science fantasy real-time strategy game in which humans and robots defend Earth from alien forces. Developed and published by Frost Giant Studios – a studio made up of former members of Blizzard’s defunct RTS team – pits Earth against demonic invaders and their angelic opponents. The game features three different modes: co-op, ranked, and a 3v3 mode with a no-elimination policy. The game’s story-driven campaign puts players in the role of heroes fighting to determine the fate of the world. The Vanguard prologue chapter is available for free, while other chapters will be available for purchase. It’s built on Unreal Engine 5 and uses Frost Giant’s proprietary “SnowPlay” technology. The combined offer players a responsive experience.",
     "game_url": "https://www.freetogame.com/open/stormgate",
     "genre": "Strategy",
     "platform": "PC (Windows)",
@@ -2291,16 +2431,26 @@
     "developer": "Frost Giant Studios",
     "release_date": "2024-07-30",
     "freetogame_profile_url": "https://www.freetogame.com/stormgate",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/586/stormgate-1.jpg",
+      "https://www.freetogame.com/g/586/stormgate-2.jpg",
+      "https://www.freetogame.com/g/586/stormgate-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10+ (64 bit)",
+      "processor": "6 Cores, 2.3 GHz",
+      "memory": "16 GB RAM",
+      "graphics": "GeForce GTX 1060",
+      "storage": "15 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 634,
     "title": "Zenless Zone Zero",
     "thumbnail": "https://www.freetogame.com/g/634/thumbnail.jpg",
     "short_description": "A free-to-play gacha-style ARPG in a post-apocalyptic urban setting.",
-    "description": "A free-to-play gacha-style ARPG in a post-apocalyptic urban setting.",
+    "description": "Welcome to the city of New Eridu, the last real bastion of mankind following an apocalyptic event that covered the world in large pocket dimensions known as Hollows. Players take on the role of one of two siblings, Bell or Wise, who are together known as Phaethon, a legendary Proxy. Proxies are effectively guides in the Hollows, working together with various agents to explore, fight monsters, and investigate mysteries. It’s not exactly a legal occupation, which is why Phaethon also runs New Eridu’s greatest video store. Neither of the Phaethon siblings enters the Hollows themselves. Instead, using a special computer setup, they possess a small sentient machine known as a bangboo to lead agents through. It is these agents that players will collect using the game’s gacha mechanic. Each agent belongs to a different faction – some legal, some not-so-much. Their faction alliances, elemental alignments, and roles can impact how each of the three-member teams players can build will work together. Players also roll for different bangboo via the game’s gacha mechanic. They are the fourth member of a team. Gameplay consists of story missions as well as regular combat content required to obtain leveling materials and endgame battles built around the largest Hollow, Hollow Zero. Players can also expect more casual content, such as running the video store, restoring a temple, and going on hangouts with their agents. They can also adopt a cat.",
     "game_url": "https://www.freetogame.com/open/zenless-zone-zero",
     "genre": "ARPG",
     "platform": "PC (Windows)",
@@ -2308,16 +2458,26 @@
     "developer": "HoYoverse",
     "release_date": "2024-07-04",
     "freetogame_profile_url": "https://www.freetogame.com/zenless-zone-zero",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/634/zzz-1.jpg",
+      "https://www.freetogame.com/g/634/zzz-2.jpg",
+      "https://www.freetogame.com/g/634/zzz-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 64-bit or later versions, DirectX: 11.1 or later versions",
+      "processor": "Intel Core i5 (7th Gen) or AMD equivalent",
+      "memory": "8 GB RAM",
+      "graphics": "NVIDIA GeForce GTX 970 or similar",
+      "storage": "57GB (unzip process requires an additional 58GB)"
+    },
+    "detail_enriched": true
   },
   {
     "id": 591,
     "title": "Battle Crush",
     "thumbnail": "https://www.freetogame.com/g/591/thumbnail.jpg",
     "short_description": "An action brawler for up to 30 players.",
-    "description": "An action brawler for up to 30 players.",
+    "description": "Up to 30 players come together in NCSoft’s action brawler Battle Crush to compete in eight-minute rounds and find out who will be the last one standing – a feat made even more difficult by the fact that the ground can fall out from beneath the players’ feet. The game allows players to combine seven skills in order to fit their playstyle. The game casts people as “Calixers”, Battle Crush’s version of Heroes. Each is inspired by mythical figures such as Poseidon, Hades, and Hermes and has their own story and skill sets. Battle Crush offers several game modes for solo players and groups. These include Battle Royale (Solo or Team), Brawl (Solo or Team), and Duel. The Battle Royale mode is built for up to 30 players and takes place in a collapsible arena. Players must survive each other and the environment to make it to the end. In the Brawl Mode, players can team up in groups of three to fight in a smaller arena. Finally, Duel is a best 3-of-5 mode in which players compete one-on-one. Players choose more than one Calixer to play as and when one player loses a round they are allowed to choose an extra item to use in the next.",
     "game_url": "https://www.freetogame.com/open/battle-crush",
     "genre": "Battle Royale",
     "platform": "PC (Windows)",
@@ -2325,16 +2485,26 @@
     "developer": "NCSoft",
     "release_date": "2024-06-27",
     "freetogame_profile_url": "https://www.freetogame.com/battle-crush",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/591/battle-crush-1.jpg",
+      "https://www.freetogame.com/g/591/battle-crush-2.jpg",
+      "https://www.freetogame.com/g/591/battle-crush-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 or later 64-bit (latest update)",
+      "processor": "Intel Core i5-6500 / AMD Ryzen 3 1200",
+      "memory": "4 GB RAM",
+      "graphics": "GTX 1060, RX 470",
+      "storage": "8 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 580,
     "title": "Screenplay CCG",
     "thumbnail": "https://www.freetogame.com/g/580/thumbnail.jpg",
     "short_description": "A collectible card game inspired by movie making.",
-    "description": "A collectible card game inspired by movie making.",
+    "description": "Movie making becomes a whole different kind of competitive in Comico Games’ ScreenPlay CCG. The characters. The tropes. The themes. They’re all there. Imagine if the characters from movies created their own movies, and had an unlimited budget to do it with. Unlike most CCGs that have players taking turns – as you normally would in a card game – ScreenPlay CCG uses simultaneous turns. The game has both players laying out their turns at the same time as they both create a cinematic piece of their own. Players must choose the cards to play and what they want their characters to do – dodge, attack, or act out performances. Players pick a combination of three lead characters and build a 40-card deck around them. As they play, they gain Narrative Points to advance their characters’ story arcs. The player to complete two story arcs first is the one to win. Cards are available via booster packs, playing the game’s missions and the crafting system. Players can use up unwanted duplicates in the crafting system to get the cards they really want.",
     "game_url": "https://www.freetogame.com/open/screenplay",
     "genre": "Card Game",
     "platform": "PC (Windows)",
@@ -2342,16 +2512,26 @@
     "developer": "Comico Games",
     "release_date": "2024-05-13",
     "freetogame_profile_url": "https://www.freetogame.com/screenplay",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/580/screenplay-ccg-1.jpg",
+      "https://www.freetogame.com/g/580/screenplay-ccg-2.jpg",
+      "https://www.freetogame.com/g/580/screenplay-ccg-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10",
+      "processor": "Dual Core 2 GHz ",
+      "memory": "4 GB",
+      "graphics": "Intel HD 4600 (AMD or NVIDIA eqivalent)",
+      "storage": "4 GB"
+    },
+    "detail_enriched": true
   },
   {
     "id": 585,
     "title": "SolForge Fusion",
     "thumbnail": "https://www.freetogame.com/g/585/thumbnail.jpg",
     "short_description": "A card-battling game in which each card levels up and becomes more powerful.",
-    "description": "A card-battling game in which each card levels up and becomes more powerful.",
+    "description": "Designed by Richard Garfield of Magic: The Gathering and Justin Gary of Ascension Deckbuilding Game, SolForge Fusion is a card-battling game in which each card levels up and becomes more powerful. The game features a unique deck mechanic where every playable deck is crafted from two algorithmically-generated faction decks. SolForge Fusion’s deck system allows players to create unique decks and therefore a unique experience each time they play. The game offers three modes: PvP, solo, and campaign. Compete against other players or explore the frozen world of Silis and earn rewards and experience. To make each match even more unique, the game offers cosmetics and power-ups. The devs also promise regular releases of new cards for players to enhance their decks with.",
     "game_url": "https://www.freetogame.com/open/solforge-fusion",
     "genre": "Card Game",
     "platform": "PC (Windows)",
@@ -2359,16 +2539,26 @@
     "developer": "Richard Garfield, Justin Gary",
     "release_date": "2024-04-16",
     "freetogame_profile_url": "https://www.freetogame.com/solforge-fusion",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/585/solforge-fusion-1.jpg",
+      "https://www.freetogame.com/g/585/solforge-fusion-2.jpg",
+      "https://www.freetogame.com/g/585/solforge-fusion-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 7 or newer",
+      "processor": "Dual core from Intel or AMD at 2.8 GHz",
+      "memory": "4 GB RAM",
+      "graphics": "nVidia GeForce 8600/9600GT, ATI/AMD Radeon HD2600/3600",
+      "storage": "10 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 589,
     "title": "Sky: Children of the Light",
     "thumbnail": "https://www.freetogame.com/g/589/thumbnail.jpg",
     "short_description": "A cozy free-to-play MMORPG from thatgamecompany.",
-    "description": "A cozy free-to-play MMORPG from thatgamecompany.",
+    "description": "When it comes to games that will make you feel warm and fuzzy, the offerings of thatgamecompany are at the top of the list. The developer of Flower, Flow, and Journey works hard to give players relaxing and comforting games, whether they be single or multiplayer. Sky: Children of the Light is no different. The MMORPG is a social adventure game that takes place throughout seven realms, with players taking on the role of a child using the light within them to heal the world. Throughout the game, players meet the spirits of their ancestors who are stuck in the world. Using their light, players can free them and send them home to the stars. To do this players explore an open world – flying, swimming, and gliding. They can go it alone, or team up with friends to go on quests, solve puzzles, and more. Unlike most MMOs, Sky: Children of the Light doesn’t use a regular chat system but encourages players to interact via emotes. Grab a friend’s hand and take them with you.",
     "game_url": "https://www.freetogame.com/open/sky-children-of-the-light",
     "genre": "MMORPG",
     "platform": "PC (Windows)",
@@ -2376,16 +2566,26 @@
     "developer": "thatgamecompany",
     "release_date": "2024-04-10",
     "freetogame_profile_url": "https://www.freetogame.com/sky-children-of-the-light",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/589/sky-1.jpg",
+      "https://www.freetogame.com/g/589/sky-2.jpg",
+      "https://www.freetogame.com/g/589/sky-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 64-bit, build 1903+ (10.0.18362)",
+      "processor": "Intel i5-6400 or AMD FX 8310",
+      "memory": "8 GB RAM",
+      "graphics": "Nvidia GeForce GTX 1030 or AMD Radeon RX 560",
+      "storage": "3 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 640,
     "title": "Project Entropy",
     "thumbnail": "https://www.freetogame.com/g/640/thumbnail.jpg",
     "short_description": "Project Entropy drops you into a living sci-fi MMO universe!",
-    "description": "Project Entropy drops you into a living sci-fi MMO universe!",
+    "description": "Project Entropy is a 3d sci-fi MMO strategy game that throws you into a unstable galaxy where civilizations rise, collide, and disappear. As a commander, you don’t just lead a fleet, you shape entire alien societies, each with unique technologies, strengths, and ways of fighting for survival across the stars. Your journey takes you across unexplored planets and shifting star systems filled with danger, opportunity, and constant conflict. Every world you encounter can be conquered, harvested, or lost to rival commanders competing for control of the same expanding frontier. Combat is built around deep customization and tactical decision-making. You’ll assemble specialized hero fleets, upgrade advanced mechs, and refine weapon systems to match your strategy, whether that’s overwhelming force, precise strikes, or coordinated multi-layered assaults in PvP and PvE battles. Beyond warfare, Project Entropy is shaped by alliances, seasonal updates, and a living galaxy that never stays the same for long. Join players worldwide, adapt to ever-changing conditions, and uncover the deeper mystery behind a universe slowly drifting toward chaos.",
     "game_url": "https://www.freetogame.com/open/project-entropy",
     "genre": "Strategy",
     "platform": "PC (Windows)",
@@ -2393,16 +2593,26 @@
     "developer": "FunPlus International",
     "release_date": "2024-04-17",
     "freetogame_profile_url": "https://www.freetogame.com/project-entropy",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/640/project-entropy-1.jpg",
+      "https://www.freetogame.com/g/640/project-entropy-2.jpg",
+      "https://www.freetogame.com/g/640/project-entropy-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": null,
+      "processor": null,
+      "memory": null,
+      "graphics": null,
+      "storage": null
+    },
+    "detail_enriched": true
   },
   {
     "id": 578,
     "title": "Predecessor",
     "thumbnail": "https://www.freetogame.com/g/578/thumbnail.jpg",
     "short_description": "A free-to-play MOBA shooter developed and published by Omeda Studios.",
-    "description": "A free-to-play MOBA shooter developed and published by Omeda Studios.",
+    "description": "Inspired By Paragon, Predecessor is a free-to-play MOBA shooter built on Unreal Engine 5. The free-to-play game features over 30 Heroes, each with unique abilities. One can shoot through walls while another turns into a raven to navigate the battlefield. No one is safe. While a shooter, Predecessor plays like a standard three-lane MOBA. Players push the objective, take down towers, and work to control their lanes. Earn gold and XP and use it to customize your playstyle. The game is welcoming to players both experienced in and new to the MOBA genre. Players can choose to take on standard roles like Jungler or do something a little more personalized, playing as a gunslinger or even a knight.",
     "game_url": "https://www.freetogame.com/open/predecessor",
     "genre": "MOBA",
     "platform": "PC (Windows)",
@@ -2410,16 +2620,26 @@
     "developer": "Omeda Studios",
     "release_date": "2024-03-28",
     "freetogame_profile_url": "https://www.freetogame.com/predecessor",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/578/predecessor-1.jpg",
+      "https://www.freetogame.com/g/578/predecessor-2.jpg",
+      "https://www.freetogame.com/g/578/predecessor-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10 Home 64 Bit",
+      "processor": "Intel® Core™ i5-4590 or similar",
+      "memory": "8 GB RAM",
+      "graphics": "NVIDIA GeForce GT 1030 2GB or AMD Radeon RX 550 equivalent",
+      "storage": "14 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 579,
     "title": "Project Apidom",
     "thumbnail": "https://www.freetogame.com/g/579/thumbnail.jpg",
     "short_description": "A free-to-play apocalyptic extraction RPG with MOBA-like combat.",
-    "description": "A free-to-play apocalyptic extraction RPG with MOBA-like combat.",
+    "description": "Fight to make it out alive in Breach.gg and RedTigerPro’s apocalyptic extraction RPG, Project Apidom. Set in the future, the game drops players onto the world of Pangea, where they will team up with friends to fight both monsters and other players. Pangea was once filled with scientists, but they now reside in the Breach where they create robots to contain their consciousness designed to fight the monsters that forced them to flee in the first place. The robots are fast but not equipped for a fight going in. Players will need to gather resources and craft items in order to fix that. Craft weapons and armor to unlock abilities and enhance the Apidom. As there are no pre-determined roles in the game, this is how players will dictate what their role is. Just be sure to keep an eye out for the enemies if you want to make it out alive. Project Apidom is free-to-play and can be downloaded via Steam or the Epic Games Store.",
     "game_url": "https://www.freetogame.com/open/project-apidom",
     "genre": "MOBA",
     "platform": "PC (Windows)",
@@ -2427,16 +2647,26 @@
     "developer": "Breach.gg",
     "release_date": "2024-03-29",
     "freetogame_profile_url": "https://www.freetogame.com/project-apidom",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/579/project-apidom-1.jpg",
+      "https://www.freetogame.com/g/579/project-apidom-2.jpg",
+      "https://www.freetogame.com/g/579/project-apidom-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "64-bit Windows 10/11",
+      "processor": "Intel® Core i5-2500K or AMD Ryzen 3 1200",
+      "memory": "8 GB RAM",
+      "graphics": "Nvidia® GeForce® GTX 1650 or AMD",
+      "storage": "10 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "id": 46,
     "title": "RAID: Shadow Legends",
     "thumbnail": "https://www.freetogame.com/g/46/thumbnail.jpg",
     "short_description": "RAID: Shadow Legends is a free-to-play turn-based fantasy RPG with hundreds of champions and several game modes.",
-    "description": "RAID: Shadow Legends is a free-to-play turn-based fantasy RPG with hundreds of champions and several game modes.",
+    "description": "RAID: Shadow Legends is a free-to-play 3D turn-based fantasy RPG with PVP and PVE battles. With hundreds of champions to collect, several game modes and regular events, there’s always something to do.",
     "game_url": "https://www.freetogame.com/open/raid-shadow-legends",
     "genre": "RPG",
     "platform": "PC (Windows)",
@@ -2444,9 +2674,19 @@
     "developer": "Plarium Global Ltd",
     "release_date": "2024-01-09",
     "freetogame_profile_url": "https://www.freetogame.com/raid-shadow-legends",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/46/raid-1.jpg",
+      "https://www.freetogame.com/g/46/raid-2.jpg",
+      "https://www.freetogame.com/g/46/raid-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 7, Windows 8, Windows 10",
+      "processor": "Intel Core i3-550 / AMD Phenom II x4 945",
+      "memory": "2 GB",
+      "graphics": "Nvidia GeForce GTS 450 / AMD Radeon HD 5750",
+      "storage": "7 GB"
+    },
+    "detail_enriched": true
   },
   {
     "id": 572,
@@ -2470,7 +2710,7 @@
     "title": "One Punch Man: World",
     "thumbnail": "https://www.freetogame.com/g/575/thumbnail.jpg",
     "short_description": "A free-to-play multiplayer 3D action game from Crunchyroll Games.",
-    "description": "A free-to-play multiplayer 3D action game from Crunchyroll Games.",
+    "description": "One Punch Man: World is a free-to-play multiplayer 3D action game from Crunchyroll Games. Players take on the role of characters from the popular anime including Saitama, Mumen, Silverfand, Rider, and Genos, and fight against some well-known villains. Each character boasts their own fighting style and unique set of abilities, just like in the anime. In keeping with that, players can expect cinematic finishing moves. Challenge monsters with a friend via the Hero Association HQ hub. It’s more fun than doing it alone. The game also offers players plenty of story to get invested in even allowing a peek at the characters’ daily lives, including more mundane things like shopping at the market. Available on Android, iOS, and PC, One Punch Man: World also features cross-play and progression.",
     "game_url": "https://www.freetogame.com/open/one-punch-man-world",
     "genre": "Action Game",
     "platform": "PC (Windows)",
@@ -2478,9 +2718,19 @@
     "developer": "Crunchyroll",
     "release_date": "2024-01-31",
     "freetogame_profile_url": "https://www.freetogame.com/one-punch-man-world",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
+    "screenshots": [
+      "https://www.freetogame.com/g/575/one-punch-man-world-1.jpg",
+      "https://www.freetogame.com/g/575/one-punch-man-world-2.jpg",
+      "https://www.freetogame.com/g/575/one-punch-man-world-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 7 SP1 (64-bit)",
+      "processor": "Intel Core i5 or equivalent",
+      "memory": "8 GB",
+      "graphics": "NVIDIA GeForce GTX 1060 (3 GB)",
+      "storage": ""
+    },
+    "detail_enriched": true
   },
   {
     "id": 576,
