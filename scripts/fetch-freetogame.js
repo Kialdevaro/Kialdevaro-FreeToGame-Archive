@@ -27,18 +27,25 @@ function readJsonSafe(filePath, fallback) {
 
 function loadExistingGames() {
   const collected = [];
+  const loadedFiles = new Set();
 
   const indexData = readJsonSafe(INDEX_PATH, null);
   if (indexData && Array.isArray(indexData.shards)) {
     for (const shardFile of indexData.shards) {
-      const list = readJsonSafe(path.join(ROOT_DIR, shardFile), []);
+      const fullPath = path.join(ROOT_DIR, shardFile);
+      if (loadedFiles.has(fullPath)) continue;
+      loadedFiles.add(fullPath);
+      const list = readJsonSafe(fullPath, []);
       if (Array.isArray(list)) collected.push(...list);
     }
   }
 
   for (const fname of fs.readdirSync(ROOT_DIR)) {
     if (/^games-\d+\.json$/.test(fname)) {
-      const list = readJsonSafe(path.join(ROOT_DIR, fname), []);
+      const fullPath = path.join(ROOT_DIR, fname);
+      if (loadedFiles.has(fullPath)) continue;
+      loadedFiles.add(fullPath);
+      const list = readJsonSafe(fullPath, []);
       if (Array.isArray(list)) collected.push(...list);
     }
   }
@@ -47,6 +54,15 @@ function loadExistingGames() {
   if (Array.isArray(legacyList)) collected.push(...legacyList);
 
   return collected;
+}
+
+function sortGamesNewestFirst(games) {
+  return [...games].sort((a, b) => {
+    const timeA = Date.parse((a && (a.updated_at || a.added_at)) || 0) || 0;
+    const timeB = Date.parse((b && (b.updated_at || b.added_at)) || 0) || 0;
+    if (timeB !== timeA) return timeB - timeA;
+    return Number(b && b.id ? b.id : 0) - Number(a && a.id ? a.id : 0);
+  });
 }
 
 function writeShards(allGames, dataChanged) {
@@ -88,14 +104,18 @@ function writeShards(allGames, dataChanged) {
 }
 
 async function fetchAllBaseGames() {
-  const res = await fetch("https://www.freetogame.com/api/games");
+  const res = await fetch("https://www.freetogame.com/api/games", {
+    signal: AbortSignal.timeout(15000)
+  });
   if (!res.ok) throw new Error(`HTTP ${res.status} saat mengambil daftar game`);
   const data = await res.json();
   return Array.isArray(data) ? data : [];
 }
 
 async function fetchGameDetail(id) {
-  const res = await fetch(`https://www.freetogame.com/api/game?id=${encodeURIComponent(id)}`);
+  const res = await fetch(`https://www.freetogame.com/api/game?id=${encodeURIComponent(id)}`, {
+    signal: AbortSignal.timeout(15000)
+  });
   if (!res.ok) return null;
   return await res.json();
 }
@@ -105,13 +125,19 @@ async function run() {
   const existing = loadExistingGames();
   const mapById = new Map();
 
-  for (const item of existing) {
-    if (!item || item.id === undefined || item.id === null) continue;
+  existing.forEach((item, index) => {
+    if (!item || item.id === undefined || item.id === null) return;
     const key = String(item.id);
     if (!mapById.has(key)) {
-      mapById.set(key, item);
+      const fallbackMs = Date.now() - ((existing.length - index) * 1000);
+      const fallbackIso = new Date(fallbackMs).toISOString();
+      mapById.set(key, {
+        added_at: fallbackIso,
+        updated_at: fallbackIso,
+        ...item
+      });
     }
-  }
+  });
 
   const baseList = await fetchAllBaseGames();
   let addedCount = 0;
@@ -125,6 +151,7 @@ async function run() {
     if (!item || item.id === undefined || item.id === null) continue;
     const key = String(item.id);
     const shortDesc = cleanText(item.short_description);
+    const nowIso = new Date().toISOString();
 
     if (!mapById.has(key)) {
       mapById.set(key, {
@@ -136,13 +163,15 @@ async function run() {
         game_url: item.game_url || "",
         genre: item.genre || "Free-to-Play",
         platform: item.platform || "PC (Windows)",
-        publisher: item.publisher || "Publisher Resmi",
-        developer: item.developer || "Developer Resmi",
+        publisher: item.publisher || "Publisher Tercatat",
+        developer: item.developer || "Developer Tercatat",
         release_date: item.release_date || "",
         freetogame_profile_url: item.freetogame_profile_url || "",
         screenshots: [],
         minimum_system_requirements: null,
-        detail_enriched: false
+        detail_enriched: false,
+        added_at: nowIso,
+        updated_at: nowIso
       });
       addedCount++;
     } else {
@@ -170,11 +199,15 @@ async function run() {
         old.detail_enriched = Array.isArray(old.screenshots) && old.screenshots.length > 0;
       }
 
-      if (changed) updatedCount++;
+      if (changed) {
+        old.added_at = old.added_at || nowIso;
+        old.updated_at = nowIso;
+        updatedCount++;
+      }
     }
   }
 
-  const allGames = Array.from(mapById.values());
+  let allGames = sortGamesNewestFirst(Array.from(mapById.values()));
   const state = readJsonSafe(STATE_PATH, { cursor: 0 });
   const startCursor = typeof state.cursor === "number" ? state.cursor : 0;
 
@@ -206,6 +239,7 @@ async function run() {
             game.minimum_system_requirements = detail.minimum_system_requirements;
           }
           game.detail_enriched = true;
+          game.updated_at = new Date().toISOString();
           enrichedCount++;
         }
         await new Promise((r) => setTimeout(r, 250));
@@ -217,12 +251,19 @@ async function run() {
     scanned++;
   }
 
+  allGames = sortGamesNewestFirst(allGames);
+  const nextCursor = allGames.length > 0 ? ((idx + addedCount) % allGames.length) : 0;
   const dataChanged = addedCount > 0 || updatedCount > 0 || enrichedCount > 0;
-  fs.writeFileSync(STATE_PATH, JSON.stringify({ cursor: idx }, null, 2) + "\n", "utf8");
+
+  fs.writeFileSync(
+    STATE_PATH,
+    JSON.stringify({ cursor: nextCursor, last_run: new Date().toISOString() }, null, 2) + "\n",
+    "utf8"
+  );
   const shardNames = writeShards(allGames, dataChanged);
 
   console.log(
-    `Selesai. Total: ${allGames.length} game, Baru: ${addedCount}, Diperbarui: ${updatedCount}, Detail dilengkapi: ${enrichedCount}, Shards: ${shardNames.join(", ")}, Cursor: ${idx}`
+    `Selesai. Total: ${allGames.length} game, Baru: ${addedCount}, Diperbarui: ${updatedCount}, Detail dilengkapi: ${enrichedCount}, Shards: ${shardNames.join(", ")}, Cursor: ${nextCursor}`
   );
 }
 
