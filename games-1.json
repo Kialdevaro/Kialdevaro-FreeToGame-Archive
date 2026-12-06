@@ -1,5 +1,63 @@
 [
   {
+    "added_at": "2026-12-04T00:44:19.798Z",
+    "updated_at": "2026-12-06T19:33:09.988Z",
+    "id": 576,
+    "title": "Battle Teams 2",
+    "thumbnail": "https://www.freetogame.com/g/576/thumbnail.jpg",
+    "short_description": "A multiplayer tactical shooter with an Eastern aesthetic.",
+    "description": "Battle Teams 2 is a multiplayer tactical shooter set in an Eastern environment. Developed and published by Wizard Games Global, the game features a selection of PvP modes as well as narrative-driven co-op PvE in which players fight waves of enemies with their friends. The game includes well-known modes such as Battle Royale and Team Deathmatch as well as more innovative ones like Big Head Hearo and Infected. Players will discover a wide selection of customizable weapons as they play, allowing them to create their own playstyle and build loadouts. Battle Teams 2 is optimized for PC with five graphics settings ranging from very low to very high. This allows access to more players no matter their current setup.",
+    "game_url": "https://www.freetogame.com/open/battle-teams-2",
+    "genre": "Shooter",
+    "platform": "PC (Windows)",
+    "publisher": "Wizard Games Global",
+    "developer": "Wizard Games Global",
+    "release_date": "2024-01-31",
+    "freetogame_profile_url": "https://www.freetogame.com/battle-teams-2",
+    "screenshots": [
+      "https://www.freetogame.com/g/576/battle-teams-2-1.jpg",
+      "https://www.freetogame.com/g/576/battle-teams-2-2.jpg",
+      "https://www.freetogame.com/g/576/battle-teams-2-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 7 64-bit or newer",
+      "processor": "i3-2310M or equivalent",
+      "memory": "4 GB RAM",
+      "graphics": "GT 520M or equivalent",
+      "storage": "48 GB available space"
+    },
+    "detail_enriched": true
+  },
+  {
+    "added_at": "2026-12-04T00:44:20.798Z",
+    "updated_at": "2026-12-06T19:33:09.382Z",
+    "id": 570,
+    "title": "The Finals",
+    "thumbnail": "https://www.freetogame.com/g/570/thumbnail.jpg",
+    "short_description": "A game-show style PvP shooter from Embark Studios.",
+    "description": "The Finals is a free-to-play game-show style PvP shooter from developer and publisher Embark Studios. When playing The Finals, players take on the role of a contestant fighting alongside teams in arenas based on real-world locations. But they won’t just be shooting. The arenas are alterable and players can take advantage of that. Even if it’s just destroying something. Players can use a variety of weapons ranging from a blade to the environment itself in combat. As anyone can alter the environment, players will need to be prepared and adjust accordingly. Along the way, players will gather fans and fame and craft a unique avatar with the game’s customization options. It’s all about making a name for yourself.",
+    "game_url": "https://www.freetogame.com/open/the-finals",
+    "genre": "Shooter",
+    "platform": "PC (Windows)",
+    "publisher": "Embark Studios",
+    "developer": "Embark Studios",
+    "release_date": "2023-12-07",
+    "freetogame_profile_url": "https://www.freetogame.com/the-finals",
+    "screenshots": [
+      "https://www.freetogame.com/g/570/the-finals-1.jpg",
+      "https://www.freetogame.com/g/570/the-finals-2.jpg",
+      "https://www.freetogame.com/g/570/the-finals-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10",
+      "processor": "Intel Core i5-6600K or AMD Ryzen R5 1600 ",
+      "memory": "12 GB ",
+      "graphics": "NVIDIA GeForce GTX 1050 Ti or AMD Radeon RX 580",
+      "storage": "18 GB"
+    },
+    "detail_enriched": true
+  },
+  {
     "added_at": "2026-12-04T00:44:21.798Z",
     "updated_at": "2026-12-06T11:00:24.508Z",
     "id": 571,
@@ -7756,44 +7814,6 @@
     "developer": "IDG GAmes",
     "release_date": "2019-11-01",
     "freetogame_profile_url": "https://www.freetogame.com/futbol-legends",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
-  },
-  {
-    "added_at": "2026-12-04T00:44:20.798Z",
-    "updated_at": "2026-12-04T00:44:20.798Z",
-    "id": 570,
-    "title": "The Finals",
-    "thumbnail": "https://www.freetogame.com/g/570/thumbnail.jpg",
-    "short_description": "A game-show style PvP shooter from Embark Studios.",
-    "description": "A game-show style PvP shooter from Embark Studios.",
-    "game_url": "https://www.freetogame.com/open/the-finals",
-    "genre": "Shooter",
-    "platform": "PC (Windows)",
-    "publisher": "Embark Studios",
-    "developer": "Embark Studios",
-    "release_date": "2023-12-07",
-    "freetogame_profile_url": "https://www.freetogame.com/the-finals",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
-  },
-  {
-    "added_at": "2026-12-04T00:44:19.798Z",
-    "updated_at": "2026-12-04T00:44:19.798Z",
-    "id": 576,
-    "title": "Battle Teams 2",
-    "thumbnail": "https://www.freetogame.com/g/576/thumbnail.jpg",
-    "short_description": "A multiplayer tactical shooter with an Eastern aesthetic.",
-    "description": "A multiplayer tactical shooter with an Eastern aesthetic.",
-    "game_url": "https://www.freetogame.com/open/battle-teams-2",
-    "genre": "Shooter",
-    "platform": "PC (Windows)",
-    "publisher": "Wizard Games Global",
-    "developer": "Wizard Games Global",
-    "release_date": "2024-01-31",
-    "freetogame_profile_url": "https://www.freetogame.com/battle-teams-2",
     "screenshots": [],
     "minimum_system_requirements": null,
     "detail_enriched": false
