@@ -1,5 +1,34 @@
 [
   {
+    "added_at": "2026-12-05T11:15:25.717Z",
+    "updated_at": "2026-12-07T02:08:22.712Z",
+    "id": 657,
+    "title": "Petit Planet",
+    "thumbnail": "https://www.freetogame.com/g/657/thumbnail.jpg",
+    "short_description": "An adorable free-to-play life sim.",
+    "description": "If you’re looking for a game that will allow you to relax, no fighting, not world-ending threats, HoYoverse has something for you. Their cozy galactic life sim Petit Planet allows players to take things easy, building their own paradise on their own little planet in the Starsea. Players can team up with a cast of furry friends who will help build the world of their dreams, helping them get organized, build a house and a museum, teach them bug gathering and fishing, and more. Players can bring these friends with them as they travel to other little worlds to gather resources. If they want a break from the planet tending, player can travel to the Galactic Bazaar to trade with each other or simply hang out.",
+    "game_url": "https://www.freetogame.com/open/petit-planet",
+    "genre": "Simulation",
+    "platform": "PC (Windows)",
+    "publisher": "HoYoverse",
+    "developer": "HoYoverse",
+    "release_date": "2026-12-04",
+    "freetogame_profile_url": "https://www.freetogame.com/petit-planet",
+    "screenshots": [
+      "https://www.freetogame.com/g/657/petit-planet-1.jpg",
+      "https://www.freetogame.com/g/657/petit-planet-2.jpg",
+      "https://www.freetogame.com/g/657/petit-planet-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows8",
+      "processor": "Intel Core 17-7700/AMDRyzen53600",
+      "memory": "8GB RAM",
+      "graphics": "NVIDIAGeForceGTX1060/AMDRadeonRX590",
+      "storage": "18GB"
+    },
+    "detail_enriched": true
+  },
+  {
     "added_at": "2026-12-04T00:44:19.798Z",
     "updated_at": "2026-12-06T19:33:09.988Z",
     "id": 576,
@@ -2857,25 +2886,6 @@
     ],
     "minimum_system_requirements": null,
     "detail_enriched": true
-  },
-  {
-    "added_at": "2026-12-05T11:15:25.717Z",
-    "updated_at": "2026-12-05T11:15:25.717Z",
-    "id": 657,
-    "title": "Petit Planet",
-    "thumbnail": "https://www.freetogame.com/g/657/thumbnail.jpg",
-    "short_description": "An adorable free-to-play life sim.",
-    "description": "An adorable free-to-play life sim.",
-    "game_url": "https://www.freetogame.com/open/petit-planet",
-    "genre": "Simulation",
-    "platform": "PC (Windows)",
-    "publisher": "HoYoverse",
-    "developer": "HoYoverse",
-    "release_date": "2026-12-04",
-    "freetogame_profile_url": "https://www.freetogame.com/petit-planet",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false
   },
   {
     "added_at": "2026-12-04T00:46:04.798Z",
