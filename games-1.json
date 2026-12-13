@@ -1,5 +1,24 @@
 [
   {
+    "id": 600,
+    "title": "Path of Exile 2",
+    "thumbnail": "https://www.freetogame.com/g/600/thumbnail.jpg",
+    "short_description": "A free-to-play, next generation sequel to Grinding Gear Games popular action RPG.",
+    "description": "A free-to-play, next generation sequel to Grinding Gear Games popular action RPG.",
+    "game_url": "https://www.freetogame.com/open/path-of-exile-2",
+    "genre": "MMORPG",
+    "platform": "PC (Windows)",
+    "publisher": "Grinding Gear Games",
+    "developer": "Grinding Gear Games",
+    "release_date": "2026-12-11",
+    "freetogame_profile_url": "https://www.freetogame.com/path-of-exile-2",
+    "screenshots": [],
+    "minimum_system_requirements": null,
+    "detail_enriched": false,
+    "added_at": "2026-12-13T03:23:01.801Z",
+    "updated_at": "2026-12-13T03:23:01.801Z"
+  },
+  {
     "added_at": "2026-12-04T00:42:52.798Z",
     "updated_at": "2026-12-09T15:46:16.435Z",
     "id": 5,
