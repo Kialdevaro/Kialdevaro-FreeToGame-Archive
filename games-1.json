@@ -1,10 +1,12 @@
 [
   {
+    "added_at": "2026-12-13T03:23:01.801Z",
+    "updated_at": "2026-12-13T20:27:52.013Z",
     "id": 600,
     "title": "Path of Exile 2",
     "thumbnail": "https://www.freetogame.com/g/600/thumbnail.jpg",
     "short_description": "A free-to-play, next generation sequel to Grinding Gear Games popular action RPG.",
-    "description": "A free-to-play, next generation sequel to Grinding Gear Games popular action RPG.",
+    "description": "Set years after the original, Path of Exile 2 continues the story of Wraeclast. The next generation action RPG from Grinding Gear Games features co-op for up to six players as well as an all-new campaign with six acts. Once again, Wraeclast is under threat. Something long thought destroyed has returned and is corrupting both land and people, resulting in madness. Path of Exile 2 features ten character classes, with each having Ascendancy specializations for a total of 36 Ascendancy Classes. It also boasts a new skill system with 240 gems granting active skills and 200 support gems that will modify their behavior. In addition, the Passive Skill Tree offers players the opportunity to dual specialize, allocating some passive skill points to two different sets of skills. Of course, it wouldn’t be Path of Exile without a wide selection of weapons, creatures, and more. Every area of the Path of Exile 2 campaign includes a boss encounter, with more than 100 unique bosses available to fight. And yes, there is plenty to do in the Endgame as well. It includes a wide selection of areas in different biomes, crafting, bosses, world encounters, and more. As with its predecessor, Path of Exile 2 is a free-to-play game with monetization based on the game’s shop featuring cosmetics and other useful items. Purchases are shared with the original PoE as well.",
     "game_url": "https://www.freetogame.com/open/path-of-exile-2",
     "genre": "MMORPG",
     "platform": "PC (Windows)",
@@ -12,11 +14,19 @@
     "developer": "Grinding Gear Games",
     "release_date": "2026-12-11",
     "freetogame_profile_url": "https://www.freetogame.com/path-of-exile-2",
-    "screenshots": [],
-    "minimum_system_requirements": null,
-    "detail_enriched": false,
-    "added_at": "2026-12-13T03:23:01.801Z",
-    "updated_at": "2026-12-13T03:23:01.801Z"
+    "screenshots": [
+      "https://www.freetogame.com/g/600/path-of-exile-2-1.jpg",
+      "https://www.freetogame.com/g/600/path-of-exile-2-2.jpg",
+      "https://www.freetogame.com/g/600/path-of-exile-2-3.jpg"
+    ],
+    "minimum_system_requirements": {
+      "os": "Windows 10",
+      "processor": "Intel® Core™ i7-7700 or AMD™ Ryzen 5 2500x",
+      "memory": "8 GB RAM",
+      "graphics": "NVIDIA® GeForce® GTX 960 (3GB), Intel® Arc™ A380, or ATI Radeon™ RX 470",
+      "storage": "100 GB available space"
+    },
+    "detail_enriched": true
   },
   {
     "added_at": "2026-12-04T00:42:52.798Z",
