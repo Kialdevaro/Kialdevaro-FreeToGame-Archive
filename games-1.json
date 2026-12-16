@@ -1,5 +1,7 @@
 [
   {
+    "added_at": "2026-12-16T04:06:08.260Z",
+    "updated_at": "2026-12-16T04:06:08.285Z",
     "id": 658,
     "title": "Silver Palace",
     "thumbnail": "https://www.freetogame.com/g/658/thumbnail.jpg",
@@ -24,9 +26,7 @@
       "graphics": "probe",
       "storage": "probe"
     },
-    "detail_enriched": true,
-    "added_at": "2026-12-16T04:06:08.260Z",
-    "updated_at": "2026-12-16T04:06:08.285Z"
+    "detail_enriched": true
   },
   {
     "added_at": "2026-12-13T03:23:01.801Z",
