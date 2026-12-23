@@ -1,5 +1,7 @@
 [
   {
+    "added_at": "2026-12-23T09:16:04.211Z",
+    "updated_at": "2026-12-23T09:16:04.623Z",
     "id": 659,
     "title": "UFL",
     "thumbnail": "https://www.freetogame.com/g/659/thumbnail.jpg",
@@ -24,9 +26,7 @@
       "graphics": "AMD Radeon RX 5600 XT or Nvidia GeForce GTX 1650",
       "storage": "30 GB available space"
     },
-    "detail_enriched": true,
-    "added_at": "2026-12-23T09:16:04.211Z",
-    "updated_at": "2026-12-23T09:16:04.623Z"
+    "detail_enriched": true
   },
   {
     "added_at": "2026-12-16T04:06:08.260Z",
